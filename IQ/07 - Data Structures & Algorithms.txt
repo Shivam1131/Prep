@@ -1,0 +1,91 @@
+Category 7: Data Structures & Algorithms
+
+Next is **Category 7: Data Structures & Algorithms**.
+
+Below are **75 unique coding problems**, consolidated from both documents and ordered **Basic → Intermediate → Advanced**. Where posts provided only a title, I’ve clarified the practice requirements.
+
+For each problem, explain your approach, handle edge cases, and state **time and space complexity**.
+
+**Basic — strings, arrays, and numbers**
+
+1. Reverse a string without using a built-in reverse method.
+2. Determine whether a string is a palindrome.
+3. Determine whether two strings are anagrams.
+4. Count character frequencies in a string and element frequencies in an array.
+5. Find the first repeated and first non-repeated character in a string.
+6. Remove duplicate characters from a string while preserving their original order.
+7. Check whether a string contains only digits. Define how you handle an empty string.
+8. Capitalize the first letter of each word in a sentence.
+9. Parse `FIRSTNAME#MIDDLENAME#LASTNAME@AGE`, count and replace separators, change name capitalization, and reverse the first name.
+10. Determine whether one string is a rotation of another.
+11. Determine whether a number is prime.
+12. Find the number of trailing zeroes in `n!` without calculating the factorial.
+13. Find the minimum and maximum elements of an array in one traversal.
+14. Find the second-largest distinct element in an array.
+15. Find the missing number from an array containing distinct values from `1` to `n`, with exactly one missing.
+16. Find duplicate elements in an array and return each duplicate once.
+17. Move all zeroes to the end of an array while preserving the order of nonzero elements.
+18. Rearrange an array so that even numbers appear before odd numbers. Discuss whether relative order must be preserved.
+19. Rotate an array to the right by `k` positions.
+20. Find the intersection of two arrays. Explain how your approach changes if duplicates must be retained.
+
+**Intermediate — searching, windows, linked lists, and matrices**
+
+21. Sort an array without using a built-in sorting function. Explain your algorithm choice.
+22. Find all unique pairs whose sum equals a target.
+23. Find all unique triplets whose sum equals a target.
+24. Merge two sorted arrays. Compare an auxiliary-array solution with an in-place approach under clearly stated storage constraints.
+25. Find the kth-largest element in an unsorted array.
+26. Search for a target in a rotated sorted array of distinct values in `O(log n)` time.
+27. Find the first non-repeating number in a list containing one million integers.
+28. Find the longest common prefix among a group of strings.
+29. Find the longest substring without repeating characters.
+30. Find the longest substring containing at most `k` distinct characters.
+31. Find the maximum sum of any contiguous window of size `k`.
+32. Find the maximum sum of any nonempty contiguous subarray.
+33. Find the longest subarray whose sum equals `k`, allowing both positive and negative numbers.
+34. Given daily stock prices, find the maximum profit from one purchase followed by one sale.
+35. Merge overlapping intervals and calculate their total covered duration without double-counting overlaps.
+36. Determine whether an expression containing brackets is balanced.
+37. Reverse a singly linked list.
+38. Swap adjacent linked-list nodes in pairs: `1 → 2 → 3 → 4 → 5` becomes `2 → 1 → 4 → 3 → 5`.
+39. Merge two sorted linked lists.
+40. Detect a cycle in a linked list and return the node where the cycle begins.
+41. Partition a linked list into nodes containing odd and even values while preserving order within each group.
+42. Perform level-order traversal of a binary tree.
+43. Find the lowest common ancestor of two nodes in a binary tree.
+44. Rotate an `n × n` matrix by 90 degrees in place.
+45. Traverse a matrix in spiral order.
+46. Given a matrix cell and radius `k`, calculate the sum within its surrounding square neighborhood, including diagonals and respecting matrix boundaries.
+47. Implement an iterator that traverses a nested list as a flat sequence.
+48. Given an unordered collection of order records, find the most recent order for each user.
+
+**Advanced — backtracking, dynamic programming, graphs, and data-structure design**
+
+49. Generate all unique permutations of a string that may contain repeated characters.
+50. Solve Combination Sum II: find unique combinations of positive integers that reach a target, using each input occurrence at most once.
+51. Repeatedly reverse a number and add it to itself until a palindrome is reached. Handle overflow and a specified iteration limit.
+52. Find the length of the longest increasing subsequence. Compare a straightforward solution with a more efficient approach.
+53. Given coin denominations and a target amount, find the minimum number of coins required, or report that the amount cannot be formed.
+54. Calculate how much rainwater can be trapped between bars of different heights.
+55. Validate a bracket string containing `{`, `}`, and `*`, where `*` may represent an opening bracket, closing bracket, or an empty string.
+56. Return the top `k` most frequent words, ordered by descending frequency and then ascending lexicographical order.
+57. Continuously maintain the top `k` most frequent items in an incoming event stream.
+58. Maintain the kth-largest number as new numbers arrive in a stream.
+59. Maintain the median of a continuously growing stream of numbers.
+60. Merge `k` sorted linked lists or sorted input streams efficiently.
+61. Implement Dijkstra’s shortest-path algorithm for a graph with nonnegative edge weights.
+62. Detect cycles in a directed service-dependency graph and identify references to nonexistent services.
+63. Solve Word Ladder: find the shortest sequence of valid one-letter transformations between two words.
+64. Determine whether a binary tree contains duplicate subtrees.
+65. Serialize and deserialize a binary tree while preserving its structure and values.
+66. Implement an LRU cache with `O(1)` lookup and update operations.
+67. Implement an LFU cache with efficient lookup, update, and eviction. Specify how frequency ties are resolved.
+68. Design a data structure supporting insertion, deletion, lookup, and uniformly random element selection in average `O(1)` time.
+69. Implement a time-based key-value store that retrieves the latest value recorded at or before a requested timestamp.
+70. Build an autocomplete data structure that returns suggestions for a prefix.
+71. Design a dynamic leaderboard supporting score updates and top-`k` queries. Define how ties are handled.
+72. Given login and logout timestamps, calculate the maximum number of simultaneously active users.
+73. Maintain rolling event counts over a moving time window while efficiently expiring old events.
+74. Given timestamped request latencies, find the longest interval satisfying an SLA threshold. Define how out-of-order events and gaps affect the result.
+75. Implement a priority-based task scheduler. Define ordering for equal priorities and how you would prevent lower-priority tasks from starving.

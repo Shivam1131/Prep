@@ -1,0 +1,64 @@
+Category 12: Spring Security & API Security
+
+Next is **Category 12: Spring Security & API Security**.
+
+Below are **50 unique questions**, consolidated from both documents and ordered **Basic → Intermediate → Advanced**.
+
+**Basic — security and identity fundamentals**
+
+1. What is Spring Security, and what problems does it solve?
+2. What is the difference between authentication and authorization?
+3. How does resource-level authorization differ from simply checking whether a user is authenticated?
+4. What is role-based access control, and how do roles relate to permissions?
+5. How does session-based authentication differ from token-based authentication?
+6. What is a JWT, and what information does each of its components contain?
+7. How do JWT and OAuth 2.0 differ in purpose? How can they be used together?
+8. How does OAuth 2.0 differ from OAuth 1.0?
+9. What is the difference between an access token and a refresh token?
+10. How do JWT access tokens differ from opaque access tokens?
+11. What is Single Sign-On, and how does it work at a high level?
+12. What is SAML, and how does its role compare with OAuth 2.0 and JWT?
+13. How do hashing, encryption, and decryption differ?
+14. How should user passwords be stored? What properties would you look for in a password-hashing mechanism?
+15. What is RSA, and where can it be used in application security?
+
+**Intermediate — Spring Security implementation and token flows**
+
+16. Explain how an HTTP request passes through the Spring Security filter chain.
+17. What are the responsibilities of `AuthenticationManager` and `AuthenticationProvider`?
+18. What information does Spring Security’s `Authentication` object contain?
+19. What is the role of `SecurityContext`, and how does application code access the current authenticated user?
+20. Walk through a JWT-based authentication flow, from credential submission to accessing a protected endpoint.
+21. How does a resource server validate a JWT before accepting it?
+22. What is token introspection, and when would you use it instead of local token validation?
+23. Explain the OAuth 2.0 Authorization Code flow from beginning to end.
+24. What happens at the authorization server’s `/authorize` endpoint?
+25. What happens at its `/token` endpoint?
+26. How would you implement role-based access control in Spring Security?
+27. What is method-level security, and how would you enable and apply it?
+28. How do `@PreAuthorize` and `@PostAuthorize` differ?
+29. What is CSRF, and how would you configure protection for an application’s authentication model?
+30. How would you manage session expiration and concurrent user sessions?
+31. How would you manage access-token expiration and refresh without generating a new token for every API call?
+32. Where would you store tokens in your application architecture, and what risks would influence that decision?
+33. How would you protect health-check and Actuator endpoints while keeping them accessible to authorized monitoring systems?
+34. Where should authentication happen in a microservices architecture, and what should individual services still verify?
+35. Explain an OAuth 2.0 service-to-service interaction, including token acquisition and presentation to the receiving service.
+
+**Advanced — authorization design, scale, and troubleshooting**
+
+36. How would you design authorization when permissions can change without redeploying the application?
+37. Two customers are both authenticated. How would you prevent one from accessing or modifying the other’s data?
+38. How would you secure service-to-service communication using OAuth 2.0 tokens, JWT validation, or mTLS? What does each mechanism establish?
+39. What does zero trust mean for communication between internal services?
+40. How would you optimize token validation in high-traffic microservices without weakening validation?
+41. How would you design an authentication system that remains scalable and available under heavy traffic?
+42. A secured API starts rejecting tokens that clients believe are valid. What would you investigate?
+43. Users experience frequent token-expiration failures. How would you investigate token lifetimes, clock differences, and refresh behavior?
+44. Authentication succeeds, but authorization fails only on certain application instances. What would you compare?
+45. An API receives apparently valid requests from an unexpected client. How would you investigate the caller’s identity, credentials, and granted access?
+46. How would you manage client secrets and other credentials across development, testing, and production?
+47. How would you store user identity information and protect credentials when deploying on AWS?
+48. A secret appears in application logs. What immediate containment and recovery steps would you take?
+49. How would you prevent credentials, tokens, and sensitive user information from leaking through logs or error responses?
+50. Describe your project’s complete authentication and authorization design. Explain its trust boundaries, token or session lifecycle, permission checks, and handling of failures.

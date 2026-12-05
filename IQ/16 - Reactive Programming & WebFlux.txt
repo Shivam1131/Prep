@@ -1,0 +1,29 @@
+Category 16: Reactive Programming & WebFlux
+
+Next is **Category 16: Reactive Programming & WebFlux**.
+
+This topic has fewer distinct questions in your documents. Below are **15 consolidated questions**, ordered **Basic → Intermediate → Advanced**.
+
+**Basic — reactive fundamentals**
+
+1. What is reactive programming in Java, and what problems does it address?
+2. What is `Flux`, and what kinds of results or events can it represent?
+3. How does asynchronous programming differ from reactive programming?
+4. How does Spring WebFlux’s execution model differ from traditional Spring MVC?
+5. What role does `WebClient` play in reactive HTTP communication?
+
+**Intermediate — execution and backpressure**
+
+6. How does `CompletableFuture` differ from Reactive Streams in the way it represents and coordinates results?
+7. What is backpressure, and why does it matter when producers generate data faster than consumers can process it?
+8. Which backpressure strategies would you consider, and what are their trade-offs?
+9. How can blocking operations undermine a reactive application’s throughput?
+10. Does using `WebClient` automatically make an entire request-processing flow non-blocking? How would you assess the complete flow?
+
+**Advanced — architecture and production scenarios**
+
+11. When would you choose WebFlux over Spring MVC, and when could that choice make the application more complex or slower?
+12. How would you choose between `CompletableFuture`, `@Async`, a message queue, and reactive programming for a business operation?
+13. A reactive endpoint calls a blocking database driver or third-party SDK. How would you handle that dependency and evaluate whether the reactive approach remains worthwhile?
+14. A downstream consumer becomes persistently slower than the incoming event rate. How would you prevent unbounded buffering while defining what happens to excess work?
+15. A WebFlux service performs poorly under load despite being described as “non-blocking.” How would you investigate blocking calls, downstream capacity, and backpressure behavior?

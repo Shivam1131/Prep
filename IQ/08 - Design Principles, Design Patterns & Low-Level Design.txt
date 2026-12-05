@@ -1,0 +1,64 @@
+Category 8: Design Principles, Design Patterns & Low-Level Design
+
+Next is **Category 8: Design Principles, Design Patterns & Low-Level Design**.
+
+Below are **50 unique questions and design exercises**, consolidated from both documents and ordered **Basic → Intermediate → Advanced**. Closely related scenarios are grouped together.
+
+**Basic — principles and pattern fundamentals**
+
+1. What is the difference between a design principle and a design pattern?
+2. What is the Single Responsibility Principle? How do you identify a class’s reasons to change?
+3. What is the Open/Closed Principle? Explain it with a practical example.
+4. What is the Liskov Substitution Principle? What makes an inheritance hierarchy violate it?
+5. What is the Interface Segregation Principle?
+6. What is the Dependency Inversion Principle? How does it relate to dependency injection?
+7. What do DRY and KISS mean? How do they influence everyday design decisions?
+8. What problem does the Singleton pattern solve, and what are its drawbacks?
+9. How do Factory Method and Abstract Factory differ?
+10. When would you use the Builder pattern?
+11. What is the Strategy pattern? Give a practical use case.
+12. What is the Observer pattern, and how does it support event-driven behavior?
+13. What problem does the Adapter pattern solve?
+14. How does the Decorator pattern add behavior without creating many subclasses?
+15. What problem does the Proxy pattern solve?
+16. When would you introduce a Facade over several components?
+17. What is the Command pattern, and when is representing an operation as an object useful?
+18. What is the State pattern, and how does it organize state-dependent behavior?
+
+**Intermediate — choosing patterns and refactoring code**
+
+19. How does Template Method differ from Strategy? What trade-offs arise from inheritance versus composition?
+20. How do Adapter, Decorator, and Proxy differ despite their similar wrapping structures?
+21. A large `UserService` handles registration, payments, email, and reporting. How would you identify responsibilities and refactor it?
+22. A payment system must support UPI, cards, and net banking without repeatedly changing existing payment logic. How would you design it?
+23. A subclass throws `UnsupportedOperationException` for an operation inherited from its parent. What would you investigate and redesign?
+24. An interface declares 15 methods, but each implementation uses only four or five. How would you split it?
+25. A service directly creates `new MySQLRepository()`. How would you apply Dependency Inversion?
+26. How can constructor injection help make dependencies explicit and support Dependency Inversion?
+27. Design notification components supporting email, SMS, WhatsApp, and future delivery channels.
+28. How would you implement a factory without an expanding chain of `if/else` statements?
+29. How can Builder support the construction of immutable objects? What responsibilities should remain in the constructed object?
+30. Compare eager, lazy, and other thread-safe Singleton implementations. What trade-offs would guide your choice?
+31. How does a traditional Java Singleton differ from a Spring singleton-scoped bean?
+32. Should a database `Connection` object be a Singleton? Explain the lifecycle and resource-management implications.
+33. A service depends directly on a third-party SDK. How would you isolate that dependency and accommodate an incompatible legacy interface?
+34. Authentication mechanisms or processing algorithms must be selected at runtime. How would you separate selection from execution?
+35. Business users need to add, remove, and combine discount rules without modifying checkout logic. How would you design this?
+36. An event must notify many interested components or clients. How would you structure registration, notification, and failure handling?
+37. An object is expensive to initialize, but most requests use only part of it. How would you design its creation and access?
+38. Several components share configuration that must refresh without restarting the application. Would you use a Singleton? What alternatives or safeguards would you consider?
+39. An order moves through `CREATED`, `APPROVED`, `REJECTED`, `CANCELLED`, and `COMPLETED`. How would you organize valid transitions and permitted operations?
+40. A payment passes through fraud checks, limit validation, risk scoring, and authorization. Any stage may reject it. How would you structure this processing chain?
+
+**Advanced — integrated design and machine coding**
+
+41. Clients need a simple interface over inventory, payment, shipping, and notification components. Design that interface and explain where orchestration belongs.
+42. Operations such as `CREATE_ORDER`, `CANCEL_ORDER`, and `REFUND_ORDER` must be independently executable. How would you model and dispatch them?
+43. Which design patterns can you identify in Spring? Explain how their actual use differs from merely matching a pattern name.
+44. Can applying SOLID or introducing design patterns make a system unnecessarily complicated? Give an example and justify a simpler design.
+45. Design an Order–Payment–Notification application using the five SOLID principles. Explain responsibilities, interfaces, dependencies, and extension points.
+46. Design a parking lot system that tracks available spaces, allocates a suitable space, and makes released spaces available again.
+47. Design a reservation system supporting availability searches, temporary seat holds, booking confirmation, and prevention of double-booking.
+48. Implement a per-user rate limiter allowing five requests per minute. Define the window semantics, handle concurrent requests, and compare sliding-window and token-bucket approaches.
+49. Build a cricket scoreboard that processes ball-by-ball input, handles runs, extras, wickets, and strike changes, and reports player and team statistics after each over.
+50. Create a low-level design for a library management system. Define the scope, model the main objects and relationships, and specify borrowing, returning, and availability rules.

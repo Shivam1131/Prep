@@ -1,0 +1,77 @@
+Category 1: Core Java & OOP
+
+Below are **65 unique Core Java & OOP questions** consolidated from both documents and ordered **Basic → Intermediate → Advanced**. Repeated wording is merged, and closely related follow-ups are grouped.
+
+**Basic — foundations**
+
+1. What are the four pillars of OOP? Explain each with a practical example.
+2. What is the difference between abstraction and encapsulation?
+3. How do getters and setters support encapsulation? Does providing them automatically make a class well encapsulated?
+4. What is the difference between an abstract class and an interface? When would you use each?
+5. Can an abstract class contain constructors, fields, and concrete methods?
+6. Can you directly instantiate an abstract class or an interface? Explain.
+7. What is the difference between method overloading and method overriding?
+8. What is the difference between an object’s identity and its state?
+9. How do `==` and `equals()` differ? How does the behavior of `Object.equals()` differ from `String.equals()`?
+10. What are the differences between `String`, `StringBuilder`, and `StringBuffer`?
+11. Why is `String` immutable? What practical advantages does this provide?
+12. What is the String Pool? How do string literals, `new String()`, and `intern()` relate to it?
+13. Explain Java’s exception hierarchy.
+14. What are checked and unchecked exceptions? Why does Java distinguish between them?
+15. Explain the execution flow of `try`, `catch`, and `finally`.
+16. What does `final` mean when applied to a variable, method, or class?
+17. How do `final`, `finally`, and the historical `finalize()` method differ?
+18. What is a marker interface? Give examples and explain its purpose.
+19. What are serialization and deserialization? Where have you used them?
+20. What is the Reflection API? Describe practical use cases.
+
+**Intermediate — language behavior and implementation**
+
+21. How do default methods and static methods in interfaces differ? What problem does each solve?
+22. Why would you make a constructor private?
+23. What happens to the compiler-provided default constructor when you declare a parameterized constructor?
+24. Why does superclass construction precede subclass initialization? What happens when a subclass constructor does not explicitly call `super()`?
+25. Can constructors be inherited or overridden? Explain.
+26. Can a class be declared `private`? How does the answer differ for top-level and nested classes?
+27. What is the difference between a static nested class and a non-static inner class? Show how to instantiate each.
+28. What is the difference between an IS-A relationship and a HAS-A relationship? When is composition preferable to inheritance?
+29. Why does Java allow multiple interfaces but not multiple class inheritance? Can an interface extend multiple interfaces?
+30. Why can’t private methods and final methods be overridden?
+31. Can a class be both `abstract` and `final`? Explain.
+32. What is method hiding? How does it differ from overriding, and how do static methods in classes and interfaces behave?
+33. Can methods be overloaded by changing only the return type?
+34. What is compile-time binding versus runtime binding? How does this apply to overloading and overriding?
+35. Given `Parent p = new Child();`, which methods and fields can be accessed? What happens when both classes declare a field with the same name?
+36. What is a covariant return type? How is it used in method overriding?
+37. What restrictions apply when changing a method’s access level during overriding?
+38. Can an overriding method declare a broader checked exception than the parent method?
+39. Which methods inherited from `Object` can be overridden, and which cannot?
+40. What is the contract between `equals()` and `hashCode()`? Implement both for a custom class and explain what breaks when the contract is violated.
+41. Can two distinct objects have the same hash code? Does an equal hash code imply that the objects are equal?
+42. What is the difference between a shallow copy and a deep copy?
+43. Write an immutable class. How would you preserve immutability if it contains mutable fields?
+44. What is the difference between `Serializable` and `Externalizable`? Demonstrate object serialization and deserialization.
+45. How does try-with-resources work? Show a practical example.
+46. When would you create a custom exception? Write an example showing how it is declared, thrown, and handled.
+47. What are the roles of `BufferedInputStream` and `BufferedOutputStream`?
+48. What are filter streams in Java I/O, and when would you use them?
+49. Write a program that calculates the areas of different shapes using OOP and polymorphism.
+50. Model a savings account or payment flow using encapsulation, abstraction, and polymorphism. Explain your class responsibilities.
+
+**Advanced — edge cases and practical judgment**
+
+51. What happens when a class implements two interfaces containing conflicting default methods? How would you resolve the conflict?
+52. How can an object have multiple interface types? Can you achieve polymorphic behavior without extending a shared concrete superclass?
+53. Why is calling an overridable method from a constructor dangerous?
+54. What happens when a constructor throws an exception? Does the caller receive a successfully constructed object?
+55. Does a `finally` block always execute? Describe circumstances where it might not.
+56. What happens when both the `try` block and the `finally` block throw exceptions?
+57. What happens when both `try` and `finally` contain `return` statements?
+58. In try-with-resources, what happens when both the operation and resource cleanup throw exceptions? How can you inspect both failures?
+59. When is it appropriate to convert a checked exception into an unchecked exception?
+60. What problems can arise from catching `Exception` or `Throwable` too broadly?
+61. How would you log, wrap, or propagate an exception while preserving its original cause?
+62. How would you optimize repeated string concatenation inside a loop?
+63. When can autoboxing and unboxing create performance problems?
+64. What does `System.out.println(Double.MIN_VALUE > 0.0d);` print, and why?
+65. How would you use reflection to invoke a private method? What limitations and trade-offs would you consider?

@@ -1,0 +1,64 @@
+Category 9: Spring Core & AOP
+
+Next is **Category 9: Spring Core & AOP**.
+
+Below are **50 unique questions**, consolidated from the questions and topics in both documents and ordered **Basic → Intermediate → Advanced**.
+
+**Basic — containers, beans, and dependency injection**
+
+1. What problems does the Spring Framework solve?
+2. What are Inversion of Control and Dependency Injection? How are they related?
+3. What is a Spring bean? How does it differ from an object created outside the Spring container?
+4. What is the difference between `BeanFactory` and `ApplicationContext`?
+5. How do constructor, setter, and field injection differ? When would you choose each?
+6. What does `@Autowired` do?
+7. When can constructor injection work without `@Autowired`? When is explicitly identifying a constructor necessary?
+8. How do `@Component`, `@Service`, `@Repository`, and `@Controller` differ?
+9. When would you use `@Bean` instead of `@Component`?
+10. What is the purpose of `@Configuration`, and how does it differ from an ordinary component class?
+11. How does component scanning discover and register beans?
+12. What bean scopes does Spring provide, and when would you use each?
+13. What does `@Lazy` do?
+14. What are the purposes of `@PostConstruct` and `@PreDestroy`?
+15. What is Aspect-Oriented Programming? Explain aspects, advice, join points, and pointcuts with a practical example.
+
+**Intermediate — lifecycle, scopes, and proxies**
+
+16. How does Spring resolve and inject dependencies internally?
+17. Multiple beans implement the same interface. How does Spring choose one, and how do `@Primary` and `@Qualifier` affect that choice?
+18. What happens when two bean definitions use the same name? Which configuration settings affect the outcome?
+19. Explain the complete bean lifecycle, from registration and instantiation through initialization and destruction.
+20. What is a `BeanPostProcessor`, and where does it participate in the bean lifecycle?
+21. How does a `BeanFactoryPostProcessor` differ from a `BeanPostProcessor`?
+22. What is a `FactoryBean`, and how does it differ from `BeanFactory`?
+23. When you inject an interface, what object does Spring actually provide? When might that object be a proxy?
+24. How can multiple instances of a singleton-scoped bean exist in one application?
+25. Does singleton scope make a bean thread-safe? How would you design a bean that handles concurrent requests?
+26. What happens when a prototype-scoped bean is injected into a singleton? How would you obtain a fresh instance when needed?
+27. How would you inject request-scoped or session-scoped dependencies into a singleton? What role do scoped proxies play?
+28. What is the self-invocation problem in proxy-based Spring AOP? How can it affect `@Transactional`, `@Async`, and `@Cacheable`?
+29. How do JDK dynamic proxies and CGLIB proxies differ? What determines which mechanism is used?
+30. How do private methods, final methods, and final classes affect proxy-based interception?
+31. What happens when one `@Bean` method calls another? How can `@Configuration(proxyBeanMethods = false)` change the behavior?
+32. What causes circular dependencies? How does the injection style affect detection and resolution?
+33. Why can `@Lazy` allow startup to succeed but move a failure to the first use of a bean?
+34. How does Spring’s application-event mechanism work? How do you publish and listen for an event?
+35. What happens when an application-event listener throws an exception? How does synchronous versus asynchronous execution affect the outcome?
+
+**Advanced — lifecycle interactions and troubleshooting**
+
+36. When would you use `@EventListener` versus `@TransactionalEventListener`?
+37. An event is published inside a transaction that later rolls back. How would ordinary listeners and `AFTER_COMMIT` listeners behave differently?
+38. What happens when a bean throws an exception during `@PostConstruct`?
+39. What happens when a `BeanFactoryPostProcessor` fails during context initialization?
+40. Changing bean initialization order appears to fix a production issue. How would you identify the underlying dependency or lifecycle problem?
+41. How do `ApplicationContextInitializer`, `BeanFactoryPostProcessor`, and `BeanPostProcessor` participate at different stages of startup?
+42. Why can declaring a `BeanFactoryPostProcessor` through a non-static `@Bean` method cause early initialization and interfere with dependency or property processing?
+43. A custom `BeanPostProcessor` replaces a bean with a new object, and previously working AOP behavior disappears. How would you investigate?
+44. A custom `FactoryBean` produces an object whose methods are not receiving expected advice. How would you investigate its creation and proxying?
+45. How does `SmartInitializingSingleton` relate to application startup? Why might expensive work there delay readiness?
+46. A developer creates `new MyService()` and finds that dependency injection and AOP annotations do not take effect. Explain the cause and possible corrections.
+47. A request reaches code that depends on a bean that has not finished initializing. How would you investigate lazy initialization, lifecycle coordination, and readiness?
+48. Implement method-level timing or logging using AOP. Explain how you select the intercepted methods and preserve return values and exception behavior.
+49. When would you deliberately keep an object outside Spring’s dependency-injection container?
+50. Within one application, inventory updates, payment handling, and invoice generation need to collaborate. How would you use dependency injection, events, and AOP while keeping business flow understandable and failures observable?

@@ -1,0 +1,54 @@
+Category 27: Observability, Performance & Production Troubleshooting
+
+Next is **Category 27: Observability, Performance & Production Troubleshooting**.
+
+Below are **40 unique questions**, consolidated from your documents and ordered from **basic to advanced**.
+
+**Basic questions**
+
+1. What is observability, and how do logs, metrics, and distributed traces complement one another?
+2. What role does Spring Boot Actuator play in monitoring a production application?
+3. How do Micrometer, Actuator, Prometheus, and Grafana work together?
+4. What is centralized logging, and why is it useful in a microservices system?
+5. What is distributed tracing, and how does it help follow a request across services?
+6. What are correlation IDs, and how would you include them in application logs?
+7. What do p95 and p99 latency mean, and why can average response time hide performance problems?
+8. How do service-level indicators, objectives, and agreements relate to monitoring an API?
+9. Which application, JVM, database, and dependency metrics would you monitor for a backend service?
+10. How do thread dumps and heap dumps differ, and when would you collect each?
+
+**Intermediate questions**
+
+11. How would you configure Prometheus to collect Spring Boot metrics and build useful Grafana dashboards?
+12. How would you instrument a business operation with custom Micrometer metrics?
+13. How would you secure Actuator endpoints while making the required monitoring data available?
+14. What roles do the ELK stack and Grafana play in an observability setup?
+15. How would you propagate tracing context across HTTP calls, asynchronous tasks, and message consumers?
+16. Logs exist in every service, but you cannot follow one request end to end. What would you change?
+17. Application logs are missing in production. How would you investigate logging configuration, output destinations, and collection failures?
+18. How would you choose alerts that detect user impact without generating excessive noise?
+19. How would you identify whether a slow request spends time in application code, database access, queues, or downstream calls?
+20. How would you investigate high CPU usage and identify the responsible Java threads or code paths?
+21. How would you use thread dumps to distinguish deadlock, lock contention, and threads waiting on external resources?
+22. How would you investigate suspected memory growth using heap dumps, garbage collection data, and allocation evidence?
+23. How can excessive logging reduce application performance, and how would you measure and reduce its impact?
+24. How would you investigate database connection pool exhaustion and distinguish leaked connections from slow queries or insufficient capacity?
+25. How would you verify that a performance improvement works under representative traffic without merely moving the bottleneck elsewhere?
+
+**Advanced and scenario-based questions**
+
+26. An API takes 300 milliseconds locally but eight seconds in production. How would you narrow down the cause?
+27. p99 latency suddenly doubles while CPU usage remains normal. What would you investigate first?
+28. An API slows down every 15 minutes. How would you correlate the spikes with scheduled activity, resource contention, or dependency behavior?
+29. HTTP 200 responses remain normal, but business operations are not completing. What additional signals would reveal the failure?
+30. A production defect disappears when extra logging is enabled. What could explain this, and how would you investigate?
+31. Distributed traces disappear precisely during incidents. How would you investigate sampling, exporter failures, buffering, and telemetry pipeline capacity?
+32. A production issue occurs only under heavy traffic and cannot be reproduced locally. How would you capture evidence and build a representative reproduction?
+33. A service accumulates thousands of threads while CPU remains low and response times worsen. What hypotheses would you test?
+34. A thread dump shows hundreds of BLOCKED threads. What can you conclude, and what further evidence is needed?
+35. Database CPU is low, but queries are slow. How would you distinguish lock waits, I/O delays, network overhead, and connection acquisition delays?
+36. The same SQL is fast when executed manually but slow through Hibernate. What differences would you investigate?
+37. Database connections increase even though traffic remains stable. Which application behaviors or configuration changes would you examine?
+38. Identical application code works in one region but fails intermittently in another. How would you compare the environments and dependencies?
+39. Users report failures, but application logs contain no exceptions. How would you investigate using metrics, traces, infrastructure signals, and business outcomes?
+40. How would you handle a production incident from initial triage and mitigation through root-cause analysis, verification, and prevention of recurrence?

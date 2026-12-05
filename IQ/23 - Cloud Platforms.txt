@@ -1,0 +1,54 @@
+Category 23: Cloud Platforms
+
+Next is **Category 23: Cloud Platforms**.
+
+Below are **40 unique questions**, consolidated from your documents and ordered from **basic to advanced**. The source material focuses mainly on **AWS**, with a few **GCP** questions.
+
+**Basic questions**
+
+1. Which AWS services are commonly used in Java backend applications, and what purpose does each serve?
+2. How do EC2, ECS, EKS, and Lambda differ, and when would you choose each?
+3. What is Elastic Beanstalk, and when would you use it to deploy a Spring Boot application?
+4. What is Amazon S3, and what application use cases does it support?
+5. How do S3, EBS, and EFS differ?
+6. What are S3 storage classes, and how would you choose one for a workload?
+7. What is an S3 presigned URL, and when would you use it?
+8. How would you choose between Amazon RDS, Aurora, and DynamoDB?
+9. How do IAM users and IAM roles differ?
+10. What are security groups, and how do they differ from network ACLs?
+11. What is an Auto Scaling Group, and how does it support application scaling?
+12. How do Application Load Balancers and Network Load Balancers differ?
+13. How do Amazon SQS and SNS differ?
+14. How do SQS Standard and FIFO queues differ?
+15. What is Amazon CloudWatch, and what can you monitor with it?
+
+**Intermediate questions**
+
+16. How would you deploy a Spring Boot application on AWS and configure its runtime dependencies?
+17. How would a Spring Boot application securely connect to a database hosted on AWS?
+18. An EC2 instance needs access to S3. How would you grant access without storing long-lived credentials on the instance?
+19. How would you store application secrets securely and make them available to running services?
+20. How would you manage application user identities and passwords securely in an AWS-hosted application?
+21. How would you use AWS services to secure access to your application’s APIs?
+22. How would you implement large-file uploads to S3, including recovery from interrupted uploads?
+23. How would you use presigned URLs to support direct uploads while controlling access and expiration?
+24. How would you evaluate S3 durability and availability requirements when choosing a storage configuration?
+25. How does DynamoDB partition data, and how would you choose an effective partition key?
+26. What are DynamoDB Global Secondary Indexes, and when would you introduce one?
+27. When would you choose Amazon MQ instead of SQS?
+28. What is Amazon EventBridge, and how would you use it to route application events?
+29. How would you design asynchronous event processing using AWS services?
+30. How would you configure logs, metrics, dashboards, and alarms for a Spring Boot application using CloudWatch?
+
+**Advanced and scenario-based questions**
+
+31. How would you design an AWS-hosted application to meet a 99.9% availability target?
+32. How would you define and implement a disaster recovery strategy, including recovery time and acceptable data loss?
+33. A Spring Boot application on AWS suddenly becomes slow or starts failing. How would you investigate compute resources, database performance, networking, and dependencies?
+34. Traffic increases sharply, but adding application instances does not improve performance. How would you identify scaling limits and adjust the architecture?
+35. A DynamoDB workload develops hot partitions and throttling. How would you investigate and improve its key design and access patterns?
+36. How would you reduce AWS infrastructure costs while preserving required performance and availability?
+37. How would you migrate an on-premises Java application to AWS, including data migration, cutover, and rollback?
+38. How would you deploy and scale a Java microservice on GCP?
+39. How would you troubleshoot a production service running on GCP?
+40. How would you design reliable cloud infrastructure for a banking application, covering availability, access control, auditability, and disaster recovery?

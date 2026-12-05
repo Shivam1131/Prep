@@ -1,0 +1,39 @@
+Category 28: Project Experience, Behavioral & Managerial Interviews
+
+Next is **Category 28: Project Experience, Behavioral & Managerial Interviews**.
+
+Below are **25 unique questions**, consolidated from your documents and ordered from **basic to advanced**. Broad discussion topics have been expanded into concrete interview questions.
+
+**Basic questions**
+
+1. Tell me about yourself, your professional experience, and the projects most relevant to this role.
+2. What are your day-to-day responsibilities in your current project?
+3. What business problem does your project solve, and who uses it?
+4. Explain your project architecture end to end, including the main components and how they interact.
+5. Which parts of the project did you personally design, implement, or own?
+6. What are your career growth goals, and how does this role fit them?
+7. What is your notice period, and what are your preferences regarding relocation?
+
+**Intermediate questions**
+
+8. Walk through a feature you delivered from requirement gathering to production, explaining your contribution at each stage.
+9. Describe the biggest technical challenge you faced in a project. How did you evaluate options and resolve it?
+10. Explain a significant architecture or technology choice in your project. Why did you choose it over the alternatives?
+11. Describe a performance improvement you implemented. How did you identify the bottleneck and measure the result?
+12. Tell me about a production bug you owned. How did you investigate it, coordinate the fix, and verify recovery?
+13. Describe a technical decision that caused a production problem. What did you learn, and what did you change afterward?
+14. Describe a conflict with a teammate and how you resolved it.
+15. Tell me about a feature or issue that required collaboration across teams. How did you manage dependencies and communication?
+16. Describe a situation where you took initiative beyond your assigned responsibilities.
+17. How do you prioritize tasks when several requests compete for your time?
+18. How do you manage deadlines and pressure during a release cycle?
+
+**Advanced and scenario-based questions**
+
+19. How would you coordinate a critical production incident while keeping stakeholders informed and managing uncertainty?
+20. Describe a situation where you had to make a technical decision with incomplete or ambiguous requirements. How did you proceed?
+21. How have you mentored junior engineers while maintaining code quality and architectural standards?
+22. Stakeholders request real-time processing, but the business requirement does not appear to need it. How would you discuss the trade-offs and reach agreement?
+23. Reliability work keeps being postponed while incidents recur. How would you make the case for changing priorities?
+24. Business users report that the system produces wrong numbers, but your technical checks pass. How would you investigate the disagreement and rebuild trust?
+25. How would you establish consistent data-modeling practices across multiple engineers and teams while accommodating different requirements?

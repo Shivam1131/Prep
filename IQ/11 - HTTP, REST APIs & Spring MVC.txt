@@ -1,0 +1,69 @@
+Category 11: HTTP, REST APIs & Spring MVC
+
+Next is **Category 11: HTTP, REST APIs & Spring MVC**.
+
+Below are **55 unique questions**, consolidated from both documents and ordered **Basic → Intermediate → Advanced**.
+
+**Basic — HTTP and REST fundamentals**
+
+1. What makes an API RESTful? Explain the main REST architectural constraints.
+2. How does REST differ from SOAP?
+3. What is the difference between HTTP and HTTPS?
+4. When would you use `GET`, `POST`, `PUT`, `PATCH`, and `DELETE`?
+5. What does idempotency mean for an HTTP operation? Which methods are defined as idempotent?
+6. How do `HEAD` and `OPTIONS` differ?
+7. What do HTTP status codes `200`, `400`, `403`, `405`, and `410` mean?
+8. What does `204 No Content` mean, and when would you return it?
+9. How does `@RestController` differ from `@Controller`?
+10. How do class-level and method-level request mappings combine?
+11. How do `@PathVariable`, `@RequestParam`, and `@RequestBody` differ?
+12. What is the difference between the `Content-Type` and `Accept` headers?
+13. What do `consumes` and `produces` specify in a Spring MVC mapping?
+14. What is a webhook, and how does it differ from polling an API?
+15. How does REST differ from gRPC? What factors would influence your choice?
+
+**Intermediate — request handling and API implementation**
+
+16. Explain the complete Spring MVC request lifecycle, including `DispatcherServlet`, `HandlerMapping`, and `HandlerAdapter`.
+17. What is a `ViewResolver`, and when does it participate in request handling?
+18. How does `@RequestBody` convert incoming JSON into a Java object? Explain the role of message converters and Jackson.
+19. How does Spring MVC convert a controller’s return value into a JSON response?
+20. Why would you use request and response DTOs instead of exposing JPA entities directly?
+21. How would you validate an incoming request body and return useful validation errors?
+22. How do `@ExceptionHandler`, `@ControllerAdvice`, and `@RestControllerAdvice` differ?
+23. How would you design a consistent error-response format across multiple controllers?
+24. How do servlet filters and Spring MVC interceptors differ in scope and execution?
+25. How would you choose between `RestTemplate`, `WebClient`, Feign, and Java’s HTTP client for an integration?
+26. How do `RestTemplate.exchange()` and `execute()` differ?
+27. Implement a controller for `/employee/details/123?city=kolkata`, binding the employee ID and city appropriately.
+28. Design an order-creation endpoint. Specify its HTTP method, URL, request body, response body, and status codes.
+29. Implement partial updates with `@PatchMapping`. How would you distinguish an omitted field from an explicitly supplied null value?
+30. Explain how pagination flows from controller parameters through the service and repository to the database.
+31. How would you combine pagination, sorting, and filtering in an API contract?
+32. What API-versioning approaches would you consider, and what trade-offs does each introduce?
+33. How would you add a response field without breaking existing clients?
+34. How would you log requests and responses while controlling payload size and protecting sensitive data?
+35. How do HTTP/2 and HTTP/3 differ from earlier HTTP versions, and what implications can this have for API communication?
+
+**Advanced — correctness, compatibility, and production scenarios**
+
+36. Request-body validation works on one endpoint but not another. How would you investigate?
+37. An endpoint returns `405 Method Not Allowed`. How would you diagnose its mappings and the incoming request?
+38. A client sends valid JSON but receives an unsupported-media-type or unacceptable-response error. How would you investigate content negotiation?
+39. An API works from Postman but fails from a browser because of CORS. How would you investigate the request and preflight behavior?
+40. An API works locally but fails behind a production gateway. How would you investigate paths, forwarded headers, routing, and timeouts?
+41. A `OncePerRequestFilter` appears to execute multiple times for one logical request. What dispatch paths and registrations would you inspect?
+42. An application has many filters and interceptors. How would you assess their ordering, overlapping responsibilities, and performance impact?
+43. What is an idempotency key? How would you define its scope and retention period?
+44. Where would you store idempotency records, and how would you coordinate concurrent requests arriving at different server instances?
+45. A request completes successfully, but the client times out and retries. How would you prevent duplicate processing and return an appropriate result?
+46. What parts of idempotency handling belong in a filter or interceptor, and what parts require coordination with business logic and persistence?
+47. Design an idempotent money-transfer endpoint. Explain how you would handle concurrent duplicate requests and partial failures.
+48. How would you design pagination for a dataset containing billions of records?
+49. How would you serve old and new API versions simultaneously and safely retire the older version?
+50. Design a webhook receiver that verifies the sender, handles duplicate deliveries, and supports safe retries.
+51. How would you support large file uploads without buffering the entire file in application memory?
+52. A large upload requires lengthy processing. How would you acknowledge acceptance and let the client track processing status?
+53. How could presigned object-storage URLs change the design of a file-upload API?
+54. JSON serialization becomes a significant part of endpoint latency. How would you investigate payload structure, object mapping, and serialization costs?
+55. An API returns correct data but has inconsistent response times. How would you separate request processing, downstream calls, serialization, and network time when investigating?

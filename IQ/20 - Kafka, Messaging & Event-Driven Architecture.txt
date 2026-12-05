@@ -1,0 +1,65 @@
+Category 20: Kafka, Messaging & Event-Driven Architecture
+
+**Basic questions**
+
+1. What is event-driven architecture, and what problems does it solve?
+2. How do point-to-point and publish-subscribe messaging models differ?
+3. What is Apache Kafka, and when would you use it?
+4. How would you choose between Kafka, RabbitMQ, and ActiveMQ?
+5. How does Kafka differ from Redis Pub/Sub in persistence, replay, and message delivery?
+6. What are the main components of Kafka architecture, and how do they interact?
+7. What is a Kafka topic, and how does it differ from a traditional message queue?
+8. What is a partition, and why does Kafka divide topics into partitions?
+9. What is an offset, and what does it identify?
+10. What are brokers and clusters in Kafka?
+11. What are producers and consumers, and how do messages flow between them?
+12. What is a consumer group, and how does it support parallel processing?
+13. What is a message key, and how does it influence partition selection?
+14. What ordering guarantees does Kafka provide within and across partitions?
+15. What is consumer lag, and how is it measured?
+
+**Intermediate questions**
+
+16. How are partitions assigned when a consumer group has fewer, equal, or more consumers than partitions?
+17. How can multiple consumer groups independently process the same topic?
+18. How does a producer select a partition when a message has no key?
+19. What are the differences between producer settings `acks=0`, `acks=1`, and `acks=all`?
+20. How do producer batching, `batch.size`, and `linger.ms` affect throughput and latency?
+21. What is an idempotent producer, and what kinds of duplicates does it prevent?
+22. Why do Kafka consumers use a pull model?
+23. How are consumer offsets stored, and what is the role of `__consumer_offsets`?
+24. How do automatic and manual offset commits differ?
+25. What are at-most-once, at-least-once, and exactly-once processing semantics?
+26. What are replication factor, leader replicas, follower replicas, and in-sync replicas?
+27. How does `min.insync.replicas` interact with producer acknowledgements?
+28. What happens when a broker hosting a partition leader fails?
+29. What is unclean leader election, and what availability and data-loss trade-offs does it introduce?
+30. What triggers consumer rebalancing, and how does it affect in-progress processing?
+31. How does cooperative rebalancing differ from eager rebalancing?
+32. How do log retention and log compaction differ?
+33. How do log segments, sequential disk access, and the operating system’s page cache contribute to Kafka performance?
+34. What is KRaft, and how does its metadata management differ from ZooKeeper-based Kafka architecture?
+35. How would you configure a producer and an `@KafkaListener` consumer in Spring Boot?
+36. How would you configure JSON serialization and deserialization, including handling malformed messages?
+37. How would you implement retries and dead-letter topics in Spring Kafka?
+38. How do Kafka transactions support atomic writes and consume-transform-produce workflows?
+
+**Advanced and scenario-based questions**
+
+39. A consumer processes a message successfully but crashes before committing its offset. What happens after restart, and how would you prevent duplicate business effects?
+40. A consumer commits an offset before completing processing and then crashes. What processing guarantee has been compromised?
+41. Consumers appear healthy, but lag keeps increasing. How would you identify the bottleneck and improve throughput?
+42. Kafka reports zero consumer lag, but users still experience delayed processing. What would you investigate?
+43. One partition receives significantly more traffic than others. How would you diagnose and address the imbalance?
+44. How would you preserve processing order for all events belonging to the same customer or order while scaling consumers?
+45. How can retries or moving failed records to another topic affect ordering, and how would you manage that trade-off?
+46. How would you prevent duplicate processing or unsafe offset commits when partitions are reassigned during a rebalance?
+47. A consumer group rebalances frequently during normal operation. What would you investigate, and how would you stabilize it?
+48. A poison message repeatedly fails. How would you isolate it, retain diagnostic information, and safely reprocess it after a fix?
+49. How would you evolve an event schema without breaking consumers that are deployed independently?
+50. How would you replay historical events without unintentionally repeating external actions such as payments or notifications?
+51. What are the boundaries of Kafka’s exactly-once semantics when processing also updates a database or calls an external API?
+52. Under what configurations or failure conditions could acknowledged Kafka messages be lost?
+53. A producer reports that an event was published, but the expected consumer never processes it. How would you investigate?
+54. How would you select partition count, replication factor, and consumer concurrency for a high-throughput workload?
+55. How would you design an Order → Payment → Inventory event flow, including event contracts, consumer groups, ordering, retries, and recovery?

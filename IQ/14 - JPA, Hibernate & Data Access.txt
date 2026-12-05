@@ -1,0 +1,59 @@
+Category 14: JPA, Hibernate & Data Access
+
+Next is **Category 14: JPA, Hibernate & Data Access**.
+
+Below are **45 unique questions**, consolidated from both documents and ordered **Basic → Intermediate → Advanced**. For questions about specific Hibernate methods, identify the version and API you are discussing.
+
+**Basic — ORM and persistence fundamentals**
+
+1. What is Object-Relational Mapping, and what problems does it solve?
+2. How do JPA, Hibernate, and Spring Data JPA differ? How do they work together?
+3. What advantages and trade-offs does JPA offer compared with direct JDBC access?
+4. What is an entity, and how does an entity instance relate to a database row?
+5. Which JPA annotations have you used, and what does each configure?
+6. How do you define an entity’s primary key?
+7. What identifier-generation strategies are available, and how would you choose one?
+8. How would you map a composite primary key?
+9. How do one-to-one, one-to-many, many-to-one, and many-to-many relationships differ?
+10. How do JPA’s `EntityManager` and Hibernate’s `Session` relate?
+11. What are the roles of `EntityManagerFactory` and `SessionFactory`?
+12. How do `CrudRepository` and `JpaRepository` differ?
+13. How does Spring Data create implementations of repository interfaces? Why can an explicit `@Repository` annotation be unnecessary?
+14. How does Spring Data JPA derive queries from repository method names?
+15. Implement retrieval of a customer by ID. Explain the responsibilities of the repository and service layers, including handling a missing customer.
+
+**Intermediate — entity lifecycle, queries, and fetching**
+
+16. Explain how entity mappings can lead to database table creation during application startup. Which configuration controls this?
+17. Explain the transient, managed, detached, and removed entity states.
+18. What is a persistence context, and how does it track managed entities?
+19. How does Hibernate dirty checking work?
+20. How do `persist()` and `merge()` differ, particularly in their treatment of the supplied entity instance?
+21. How does Spring Data JPA’s `save()` decide whether to persist or merge an entity?
+22. How does `saveAndFlush()` differ from `save()`? How does flushing differ from committing?
+23. In Hibernate versions that provide them, how do `save()` and `saveOrUpdate()` behave?
+24. In Hibernate versions that provide them, how do `get()` and `load()` differ?
+25. How do JPQL and native SQL queries differ? When would you choose each?
+26. How would you use `@Query` when repository-derived methods are insufficient?
+27. When would you use the Criteria API or Spring Data Specifications for dynamic queries?
+28. How do lazy and eager fetching differ? What trade-offs arise when choosing between them?
+29. What is the N+1 query problem, and how can ordinary entity navigation trigger it?
+30. How does a fetch join affect association loading?
+31. What is an entity graph, and how would you use `@EntityGraph` to control fetching?
+32. How do Hibernate’s first-level and second-level caches differ in scope and behavior?
+
+**Advanced — correctness, caching, and production behavior**
+
+33. How would you decide what to place in a second-level cache and evaluate its consistency and performance trade-offs?
+34. How would you implement soft deletion while ensuring ordinary reads do not unexpectedly return deleted records?
+35. How does a version column support optimistic locking in JPA?
+36. When would you choose optimistic versus pessimistic locking?
+37. Multiple users update the same product’s stock concurrently. How would you prevent lost updates and handle conflicts?
+38. `LazyInitializationException` occurs in production but not locally. How would you investigate persistence-context boundaries and fetching differences?
+39. An endpoint’s query count grows with the number of returned records. How would you detect the N+1 pattern and verify that your fix removes it?
+40. The same SQL runs quickly in a database client but slowly through Hibernate. What additional work or configuration differences would you investigate?
+41. A JPA query works well with 100 rows but becomes very slow with one million. How would you separate SQL execution, fetching, hydration, and application-side processing costs?
+42. Hibernate generates SQL statements that the developer did not expect. How would you trace them to entity access, dirty checking, flushing, or relationship loading?
+43. A large read or update operation causes unexpected memory growth. How would you investigate persistence-context retention and control memory usage?
+44. How can Open Session in View conceal lazy-loading behavior and database work outside the intended service boundary? What trade-offs would you evaluate?
+45. How would you validate data before persistence while still enforcing correctness when concurrent requests race? Which checks belong in application code, and which require database constraints?

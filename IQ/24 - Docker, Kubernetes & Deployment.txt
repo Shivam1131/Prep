@@ -1,0 +1,44 @@
+Category 24: Docker, Kubernetes & Deployment
+
+Next is **Category 24: Docker, Kubernetes & Deployment**.
+
+Below are **30 unique questions**, consolidated from your documents and ordered from **basic to advanced**.
+
+**Basic questions**
+
+1. What is Docker, and why would you use it to package a Spring Boot application?
+2. What is the difference between a Docker image and a container?
+3. How would you write a Dockerfile to build and run a Spring Boot application?
+4. What is a multi-stage Docker build, and how can it reduce image size?
+5. What is Kubernetes, and how does its role differ from Docker's?
+6. What is a Kubernetes pod, and how does it relate to the containers running an application?
+7. How do Kubernetes Deployment, StatefulSet, and DaemonSet resources differ?
+8. How do liveness and readiness probes differ?
+9. How do rolling, blue-green, and canary deployment strategies differ?
+
+**Intermediate questions**
+
+10. How would you deploy a containerized Spring Boot application on Kubernetes and make it accessible to clients?
+11. An application works locally but behaves differently inside Docker. Which runtime and environment differences would you investigate?
+12. How would you configure health probes for an application that starts slowly or depends on external services?
+13. How would you configure JVM heap limits relative to a container's memory limit while allowing room for non-heap memory?
+14. How would you configure graceful shutdown for a Spring Boot application running in Kubernetes?
+15. How would you achieve a rolling deployment without interrupting active requests or reducing capacity below the required level?
+16. How would you validate a canary release and decide whether to increase traffic or roll it back?
+17. How would you switch traffic between blue and green environments and preserve a safe rollback path?
+18. How would you maintain compatibility between old and new application versions during a deployment, including database changes?
+19. How would you investigate an application that behaves correctly in staging but fails in production?
+20. How would you determine whether an application is safe to scale across multiple pods, including its use of local state and sessions?
+
+**Advanced and scenario-based questions**
+
+21. A pod repeatedly restarts, but application logs contain no useful error. Which Kubernetes events, container states, and previous logs would you inspect?
+22. A Java container is OOMKilled without reporting a Java OutOfMemoryError. How would you investigate the difference between heap usage and total container memory?
+23. One pod fails while other replicas work correctly. How would you compare their images, configuration, resources, and placement?
+24. Pods are marked Ready, but users receive errors or intermittent 504 responses. What does readiness establish, and where would you investigate next?
+25. The Horizontal Pod Autoscaler increases replicas from 5 to 50, but latency gets worse. What shared resource limits or bottlenecks could explain this?
+26. Restarting pods temporarily restores performance. How would you identify the underlying issue instead of relying on repeated restarts?
+27. Users continue seeing old application behavior after a deployment. How would you verify image versions, rollout completion, traffic routing, and cached responses?
+28. A deployment passes health checks but increases latency or error rates. What evidence would trigger rollback, and how would you execute it safely?
+29. A deployment causes a sudden increase in 4xx responses rather than 5xx responses. Which compatibility, routing, and security changes would you investigate?
+30. A pod is terminated while processing long-running requests. How would you coordinate traffic removal, termination grace periods, and application shutdown to minimize interrupted work?

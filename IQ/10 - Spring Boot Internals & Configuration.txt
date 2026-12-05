@@ -1,0 +1,64 @@
+Category 10: Spring Boot Internals & Configuration
+
+Next is **Category 10: Spring Boot Internals & Configuration**.
+
+Below are **50 unique questions**, consolidated from both documents and ordered **Basic → Intermediate → Advanced**. For version-sensitive questions, specify the Spring Boot version you are discussing.
+
+**Basic — Spring Boot fundamentals**
+
+1. How does Spring Boot differ from the Spring Framework?
+2. What does “convention over configuration” mean in Spring Boot?
+3. How does Spring Boot reduce the need for manual and XML-based configuration?
+4. What is a Spring Boot starter, and what problem does it solve?
+5. Which annotations does `@SpringBootApplication` combine, and what does each contribute?
+6. How do `application.properties` and `application.yml` differ? When might you prefer one format?
+7. What is externalized configuration, and why is it useful?
+8. What are Spring profiles? How would you use them for development, testing, and production?
+9. What is an executable or “fat” JAR? How does it differ from an ordinary JAR?
+10. What is an embedded web server, and how does it simplify application deployment?
+11. How does Spring Boot manage dependency versions without requiring a version for every dependency?
+12. What is `CommandLineRunner`, and when would you use it?
+13. What is Spring Boot Actuator, and what capabilities does it provide?
+14. How does Spring Boot configure logging?
+15. How do `@Value` and `@ConfigurationProperties` differ?
+
+**Intermediate — startup, auto-configuration, and property resolution**
+
+16. Walk through what happens after `SpringApplication.run()` is called.
+17. What happens when you add `spring-boot-starter-web` to an application?
+18. How does Spring Boot decide which auto-configurations to apply? What role do conditional annotations play?
+19. How has auto-configuration discovery changed across Spring Boot versions, and where does `SpringFactoriesLoader` fit?
+20. How does `@EnableAutoConfiguration` differ from `@Import`?
+21. How can you exclude an auto-configuration, and what consequences should you consider?
+22. What happens when you define your own bean for a component that Spring Boot would otherwise auto-configure?
+23. How does Spring Boot decide whether and how to configure a `DataSource`?
+24. How are configuration files, environment variables, system properties, and command-line arguments combined?
+25. What happens when `application.properties` and `application.yml` both exist in the same location?
+26. How is the effective server port determined when several configuration sources specify different values?
+27. How are profile-specific configuration files loaded? What happens when multiple profiles are active?
+28. How would you bind a nested configuration structure to a Java object?
+29. How would you validate required configuration and provide sensible defaults for optional values?
+30. Why might logging levels or output destinations differ between local and production environments?
+31. How would you decide which Actuator endpoints to expose and how to restrict access?
+32. How would you implement and manage feature toggles safely?
+33. What is configuration hot reload? Which settings can realistically change without restarting the application?
+34. How does Spring Boot detect, configure, and start an embedded server such as Tomcat?
+35. An application repeatedly attempts database connections during startup. How would you identify which component is responsible and configure its behavior?
+
+**Advanced — conflicting configuration, diagnosis, and upgrades**
+
+36. How does Spring Boot determine auto-configuration ordering? How does that differ from bean initialization order?
+37. Two auto-configurations attempt to provide the same component under overlapping conditions. How would you investigate the outcome?
+38. Replacing an auto-configured bean causes metrics or health checks to disappear. How would you identify which supporting configuration was affected?
+39. A property is present, but `@Value` does not inject the expected value. What would you check?
+40. A `@ConfigurationProperties` object contains defaults or missing values instead of the expected configuration. How would you investigate registration, binding, naming, and validation?
+41. You edit `application.properties`, but production behavior does not change. How would you trace the effective property value and its source?
+42. An application unexpectedly uses development settings in production. How would you investigate profile activation and configuration precedence?
+43. An application runs correctly from an IDE but fails as an executable JAR. How would you investigate packaging, dependencies, resources, and class loading?
+44. Startup time increases from 15 seconds to several minutes. How would you identify expensive initialization and verify an improvement?
+45. Startup succeeds, but the first request fails because an external dependency is unavailable. How would you design startup checks and readiness behavior?
+46. How would you choose a Spring Boot major version for an existing application, considering compatibility, support, dependencies, and migration effort?
+47. What would you investigate when migrating from Spring Boot 2 to Spring Boot 3, including Java requirements and Jakarta-related changes?
+48. What would you verify when migrating from Spring Boot 3 to Spring Boot 4, particularly around dependency compatibility, serialization, and configuration modules?
+49. How would you migrate an application’s tracing setup when its existing Spring Cloud Sleuth integration is no longer appropriate for the target Spring Boot version?
+50. How would you plan, test, and roll out a Spring Boot upgrade while detecting configuration regressions and preserving a rollback path?

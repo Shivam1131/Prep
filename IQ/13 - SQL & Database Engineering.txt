@@ -1,0 +1,66 @@
+Category 13: SQL & Database Engineering
+
+Next is **Category 13: SQL & Database Engineering**.
+
+Below are **50 unique questions and query exercises**, consolidated from both documents and ordered **Basic → Intermediate → Advanced**.
+
+For SQL exercises, specify your database dialect and clarify how you handle **duplicates, ties, nulls, and ordering**.
+
+**Basic — SQL and database fundamentals**
+
+1. How do relational and NoSQL databases differ? What kinds of requirements influence the choice?
+2. What is the difference between a primary key and a unique constraint?
+3. What are DDL, DML, DQL, TCL, and DCL? Give examples.
+4. How do `DELETE` and `TRUNCATE` differ? Which behaviors depend on the database?
+5. Explain normalization through First, Second, and Third Normal Form.
+6. When would you deliberately denormalize a database? What trade-offs does this introduce?
+7. How do `INNER JOIN`, `LEFT JOIN`, and `RIGHT JOIN` differ?
+8. What is a self-join, and when would you use one?
+9. What is the difference between `WHERE` and `HAVING`?
+10. How does SQL treat `NULL` in comparisons, filtering, and aggregation?
+11. How do `UNION` and `UNION ALL` differ?
+12. What is a subquery, and when would you use one?
+13. What is a database index? How can it help reads and affect writes?
+14. How do OLTP and OLAP workloads differ?
+15. What is connection pooling, and why do applications use it?
+
+**Intermediate — query writing, indexing, and schema design**
+
+16. Write a query to inspect the tables and columns available in a database schema.
+17. Write an `INNER JOIN` query combining related information from two tables.
+18. Find records in one table that have no matching record in another table.
+19. Use a self-join to return employees alongside their managers.
+20. Count employees in each department and return only departments exceeding a specified employee count.
+21. Find employees who share the same salary with at least one other employee.
+22. Find the highest salary in each department and return the corresponding employees, including ties.
+23. Find employees earning more than their own department’s average salary.
+24. Find the nth-highest distinct salary, including a solution that does not use `LIMIT` or `TOP`.
+25. Detect duplicate rows based on a specified set of business columns.
+26. Remove duplicate rows while retaining one clearly defined record from each duplicate group.
+27. Use conditional expressions to map values such as `A → Apple` and `B → Banana`, with explicit handling for null and unknown values.
+28. Retrieve 20 users starting from the fifth row, returning only their first and last names. Ensure deterministic ordering.
+29. Use `RANK()` to rank employees by salary. Explain how ties affect subsequent ranks.
+30. How does HikariCP manage the borrowing and returning of database connections?
+31. Would indexing every column improve performance? How would you decide which indexes are justified?
+32. How does column order in a composite index affect its usefulness for different queries?
+33. How would you read a query execution plan to identify expensive operations?
+34. Design a relational schema for an order-management system, explaining relationships, constraints, and expected access patterns.
+35. Design a database schema for a ride-sharing application, including riders, drivers, trips, and payments.
+
+**Advanced — optimization, scaling, and production changes**
+
+36. A query takes three seconds, and the target is under 100 milliseconds. How would you investigate and optimize it?
+37. A query runs quickly in development but takes ten seconds in production. What differences would you examine?
+38. A query becomes slower after an index is added. What explanations would you investigate?
+39. Database CPU reaches 100% after an application deployment. How would you identify the responsible workload?
+40. One slow query starts degrading the entire application. How could its effects spread through database and application resources?
+41. HikariCP reports that connections are unavailable even though the database is reachable. How would you investigate leaks, long-held connections, and demand?
+42. How would you size and tune a connection pool? Why might increasing its size reduce overall performance?
+43. A table contains millions of rows and receives frequent reads and writes. How would you evaluate its schema, indexes, and growth strategy?
+44. How do table partitioning, sharding, and replication differ? What problem does each address?
+45. An application writes to the primary database but immediately reads stale data from a replica. How would you address this behavior?
+46. How would you implement efficient database pagination over a very large table? Compare offset-based and keyset approaches.
+47. Add a new column to a table containing 300 million rows without an unacceptable interruption to service. What database-specific behavior would you verify first?
+48. How would you backfill a large table while new writes continue, controlling load and supporting safe resumption after failure?
+49. An application moves from MySQL or SQL Server to Oracle. What SQL, data-type, schema, and application assumptions would you review?
+50. Explain a database schema and optimization decision from your project. What alternatives did you consider, and what evidence showed the chosen approach worked?

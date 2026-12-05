@@ -1,0 +1,56 @@
+Category 15: Transaction Management
+
+Next is **Category 15: Transaction Management**.
+
+Below are **40 unique questions**, consolidated from the questions and scenarios in both documents and ordered **Basic → Intermediate → Advanced**.
+
+For implementation-dependent questions, specify the **database, Spring configuration, and transaction manager** involved.
+
+**Basic — transaction fundamentals**
+
+1. What is a database transaction, and why do applications need transactions?
+2. Explain atomicity, consistency, isolation, and durability with a practical example.
+3. What is the difference between committing and rolling back a transaction?
+4. What is transaction isolation, and why does it matter when requests execute concurrently?
+5. Explain `READ_UNCOMMITTED`, `READ_COMMITTED`, `REPEATABLE_READ`, and `SERIALIZABLE`.
+6. What are dirty reads, non-repeatable reads, and phantom reads? Demonstrate each with two concurrent transactions.
+7. What is transaction propagation, and how does it differ from isolation?
+8. What does Spring’s `@Transactional` annotation do?
+9. How would you decide where a transaction should begin and end in a service operation?
+10. What does `@Transactional(readOnly = true)` communicate, and what optimizations might it enable?
+11. What are Spring’s default rollback rules for checked and unchecked exceptions?
+12. How does a local database transaction differ from a transaction involving multiple independent resources or services?
+
+**Intermediate — Spring behavior and propagation**
+
+13. Walk through how Spring starts, joins, commits, or rolls back a transaction around a proxied method call.
+14. How do method visibility, final methods, and static methods affect proxy-based transactional interception?
+15. A method calls another `@Transactional` method in the same class. How does the outcome differ depending on whether a transaction is already active?
+16. What happens when an exception is caught and suppressed inside a transactional method?
+17. How would you configure rollback for a checked exception or prevent rollback for a particular exception?
+18. How does `REQUIRED` behave when a transaction already exists and when none exists?
+19. How does `REQUIRES_NEW` affect an existing outer transaction?
+20. How does `NESTED` differ from `REQUIRES_NEW`? What role do savepoints and transaction-manager support play?
+21. How do `SUPPORTS` and `MANDATORY` differ?
+22. How do `NOT_SUPPORTED` and `NEVER` differ?
+23. A method joins an existing transaction but declares a different isolation level or read-only setting. Which settings take effect?
+24. Does a read-only transaction necessarily prevent database writes? How would you verify the behavior of your stack?
+25. What is transaction synchronization, and what role does `TransactionSynchronizationManager` play?
+26. How would you arrange for an action to execute only after a successful commit?
+27. How does publishing an ordinary application event inside a transaction differ from using a transaction-bound listener?
+28. What happens to transaction context when work moves to another thread or an asynchronous event listener?
+
+**Advanced — failure scenarios and production diagnosis**
+
+29. An inner operation marks a shared transaction rollback-only, but the outer method catches the exception and returns normally. What happens when the outer operation completes?
+30. An inner `REQUIRES_NEW` transaction commits, but the outer transaction later rolls back. Which changes remain?
+31. How can `REQUIRES_NEW` affect database connection demand and contribute to pool exhaustion?
+32. Two database transactions deadlock. How would you investigate their queries, lock acquisition order, and transaction duration?
+33. Two requests read the same value and then overwrite each other’s updates. Why might a transaction alone be insufficient to prevent this?
+34. How would you choose an isolation level for an inventory or payment operation while balancing correctness and throughput?
+35. A transactional method makes a slow HTTP call while holding database resources. What problems can this cause, and how would you redesign the boundary?
+36. An order operation saves an order, calls a payment service, and updates payment status. What can a local transaction undo if payment succeeds but the database later rolls back?
+37. A database commit succeeds, but publishing a corresponding Kafka event fails. Why is an after-commit callback alone insufficient to guarantee eventual publication?
+38. A database fails between debiting one account and crediting another. How would you reason about atomicity and determine the final transaction outcome?
+39. A method annotated with `@Transactional` leaves partial updates behind after failure. How would you investigate interception, rollback rules, propagation, and participating resources?
+40. How would you test transaction behavior—including rollback, nested calls, independent commits, concurrent updates, and failures near the commit boundary?

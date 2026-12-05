@@ -1,0 +1,64 @@
+Category 6: JVM, Memory Management & Garbage Collection
+
+Next is **Category 6: JVM, Memory Management & Garbage Collection**.
+
+Below are **50 unique questions**, consolidated from both documents and ordered **Basic → Intermediate → Advanced**.
+
+**Basic — JVM and memory fundamentals**
+
+1. What are the differences between the JVM, JRE, and JDK?
+2. What are the main components of JVM architecture, and what responsibilities does each have?
+3. How do heap memory and thread-stack memory differ?
+4. What is Metaspace? How does it differ from the historical PermGen space?
+5. What are the Young Generation and Old Generation in a generational garbage collector?
+6. How does the JVM allocate memory for objects?
+7. What is garbage collection, and what problem does it solve?
+8. How does the JVM determine whether an object is eligible for garbage collection?
+9. What are GC roots, and why are they important when analyzing object reachability?
+10. How do strong, soft, weak, and phantom references differ?
+11. How can a Java application leak memory despite automatic garbage collection?
+12. How does a memory leak differ from legitimately high memory usage?
+13. What is the difference between `OutOfMemoryError` and `StackOverflowError`?
+14. What are Bootstrap, Platform, and Application ClassLoaders?
+15. What is the JIT compiler, and how does it improve application performance?
+
+**Intermediate — JVM internals, collectors, and diagnostic tools**
+
+16. Explain the class-loading lifecycle: loading, linking, and initialization.
+17. How can class-loader boundaries cause class-identity or casting problems in a large application?
+18. How can class loaders contribute to memory leaks?
+19. What do Minor GC, Major GC, and Full GC mean? How does their interpretation depend on the collector?
+20. What happens during a stop-the-world pause, and how can it affect request latency?
+21. How do Serial GC, Parallel GC, G1 GC, and ZGC differ in their goals and trade-offs?
+22. How does G1 organize the heap and choose regions to collect?
+23. What can trigger a Full GC?
+24. Which metrics would you examine to determine whether garbage collection is operating effectively?
+25. How can GC tuning improve latency while reducing throughput, or vice versa?
+26. Why can increasing the maximum heap size sometimes make performance worse?
+27. What is escape analysis, and how can it reduce allocation or synchronization overhead?
+28. Why can application performance change after JVM warm-up?
+29. How can excessive creation of short-lived objects affect performance?
+30. How can String objects contribute to memory pressure or `OutOfMemoryError`?
+31. How can listeners and callbacks retain objects longer than intended?
+32. How can static collections and unbounded caches cause memory retention?
+33. How can Hibernate or JPA usage cause unexpected memory growth?
+34. What is a heap dump, and how does it differ from a thread dump?
+35. How would you capture a heap dump from a production JVM? What operational impact would you consider?
+
+**Advanced — memory analysis and production scenarios**
+
+36. How would you analyze a heap dump to identify the objects consuming the most memory?
+37. What is the difference between an object’s shallow size and retained size?
+38. What is a dominator tree, and how does it help identify memory-retention problems?
+39. How would you trace an unexpectedly retained object back to a GC root?
+40. How can Java Flight Recorder help investigate allocations, garbage collection, and memory growth?
+41. How would you investigate a suspected memory leak in a running application that has not yet crashed?
+42. Old Generation usage rises continuously over several hours. How would you investigate?
+43. Why might memory usage remain high after garbage collection?
+44. How would you distinguish a memory leak from an application that simply needs more heap?
+45. How can `OutOfMemoryError` occur even when some Java heap space remains available?
+46. Metaspace usage keeps increasing. What hypotheses would you investigate?
+47. How can memory fragmentation affect allocation and garbage-collection behavior?
+48. GC behavior changes substantially after a small application release. How would you identify what changed?
+49. How would you investigate JVM memory problems in Kubernetes, considering both JVM settings and container memory limits?
+50. A service starts with modest memory usage, grows steadily, experiences frequent Full GC, and eventually crashes. Walk through your investigation, diagnosis, fix, and validation.

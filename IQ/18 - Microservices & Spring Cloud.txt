@@ -1,0 +1,54 @@
+Category 18: Microservices & Spring Cloud
+
+Next is **Category 18: Microservices & Spring Cloud**.
+
+Below are **40 unique questions**, consolidated from your documents and arranged from **basic to advanced**. Closely related questions are merged.
+
+**Basic questions**
+
+1. What is microservices architecture, and how does it differ from a monolithic architecture?
+2. What are the main advantages and challenges of microservices?
+3. When should you choose microservices, and when would a monolith be more appropriate?
+4. How do Spring Framework, Spring Boot, and Spring Cloud relate to building microservices?
+5. How do you identify service boundaries and assign responsibilities to individual microservices?
+6. What are the different ways microservices communicate with one another?
+7. What is the difference between synchronous and asynchronous service communication?
+8. What is service discovery, and why is it needed?
+9. What is an API gateway, and why would clients communicate through it?
+10. What is load balancing in a microservices architecture?
+11. How do an API gateway, service discovery, and a load balancer differ?
+12. What is the database-per-service pattern, and how does it compare with sharing a database?
+13. What is centralized configuration, and how does it differ from keeping configuration inside each service?
+14. What is the sidecar pattern, and what problems does it address?
+
+**Intermediate questions**
+
+15. How does a Spring Boot service register with Eureka, and how do other services discover it?
+16. What is the difference between client-side and server-side service discovery?
+17. What factors would you consider when choosing between Eureka and Consul?
+18. What is the difference between client-side and server-side load balancing?
+19. How does Spring Cloud LoadBalancer select a service instance for an outgoing request?
+20. How would you migrate an application using Ribbon to Spring Cloud LoadBalancer?
+21. What is Spring Cloud OpenFeign, and how do you define and use a declarative HTTP client?
+22. How would you configure OpenFeign to resolve service names through discovery and distribute requests across instances?
+23. How would you use a Feign `RequestInterceptor` to propagate required headers between services?
+24. How would you set up Spring Cloud Config Server and connect multiple Spring Boot services to it?
+25. How would you organize shared, service-specific, and environment-specific configuration in a centralized configuration repository?
+26. How would you configure an API gateway to route requests to dynamically discovered service instances?
+27. Which responsibilities belong in an API gateway, and which should remain within individual services?
+28. How would you implement request aggregation when a client needs information from several microservices?
+29. What role does Spring Cloud Stream play in asynchronous communication between services?
+30. How would you arrange message delivery when five different microservices must each receive the same event?
+
+**Advanced and scenario-based questions**
+
+31. How would you incrementally migrate a large Spring Boot monolith into independently deployable microservices?
+32. How would you divide an application into catalog, order, payment, search, and notification services while defining clear ownership?
+33. What signs indicate that a microservices system has become a distributed monolith, and how would you address them?
+34. How would you migrate services away from a shared database without disrupting existing functionality?
+35. Service A publishes an event consumed by Service B, which then calls Service C synchronously. How would you evaluate this communication design?
+36. When would synchronous communication be preferable to asynchronous messaging despite the additional runtime dependency?
+37. How would you reduce latency caused by frequent or excessively granular calls between microservices?
+38. A service is reachable directly, but requests through the gateway fail. How would you investigate routing, discovery, and instance selection?
+39. How would you introduce configuration changes across multiple services while controlling refresh behavior, validation, and rollback?
+40. How would you design a new Spring Boot microservice from scratch, covering its boundaries, configuration, discovery, communication, gateway integration, and data ownership?

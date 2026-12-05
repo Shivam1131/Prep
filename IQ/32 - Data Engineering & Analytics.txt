@@ -1,0 +1,34 @@
+Category 32: Data Engineering & Analytics
+
+Next is **Category 32: Data Engineering & Analytics**.
+
+Below are **20 unique questions**, consolidated from your documents and ordered from **basic to advanced**. Foundational questions expand concepts named in the source material.
+
+**Basic questions**
+
+1. How do batch processing and near-real-time processing differ, and how would you choose between them for an analytics requirement?
+2. What is columnar storage, and why is it useful for analytical queries?
+3. What is data freshness, and how would you define a freshness objective for a dataset or dashboard?
+4. What are data contracts, and how do they define expectations between data producers and consumers?
+5. What is data lineage, and how can it help investigate incorrect or delayed analytics results?
+
+**Intermediate questions**
+
+6. How would you design a data warehouse for an online retailer, including the main facts, dimensions, and reporting needs?
+7. As the first data engineer on a project, which data layers and schemas would you establish, and why?
+8. How would you create a shared source of business metrics so individual dashboards do not duplicate or reinterpret business logic?
+9. Write SQL to calculate D1, D7, and D30 user retention, explicitly defining cohorts and return windows and avoiding duplicate user counts.
+10. How would you make analytical SQL results deterministic when values are tied and the input order is unstable?
+11. How would you compute rolling order counts per minute, including window boundaries and late-arriving events?
+12. Why do exact counts become expensive at scale, and when would approximate results be acceptable?
+13. How would you implement and validate data contracts so upstream changes cannot silently break downstream pipelines?
+
+**Advanced and scenario-based questions**
+
+14. A query becomes slower after adding a filter in a distributed query engine. How would you investigate changes in its execution plan and data movement?
+15. A query over columnar data scans much more data than expected despite having predicates. What would you investigate about pruning, data layout, and filter execution?
+16. What is write amplification in data lakes or warehouses, and how would you reduce it in tables with frequent merges?
+17. Compaction improves read performance but delays fresh data availability. How would you balance these competing requirements?
+18. How would you design a unified batch and near-real-time analytics system without duplicating business logic?
+19. How would you build a replay-safe ingestion pipeline that handles duplicate records, watermarks, late arrivals, and historical reprocessing?
+20. How would you design data observability covering freshness objectives, anomaly checks, lineage, and incident triage while controlling platform costs?

@@ -1,0 +1,59 @@
+Category 19: Distributed Systems & Resilience
+
+Next is **Category 19: Distributed Systems & Resilience**.
+
+Below are **45 unique questions**, consolidated from your documents and ordered from **basic to advanced**.
+
+**Basic questions**
+
+1. What is a distributed system, and what challenges arise when operations span multiple services?
+2. What is a partial failure, and how does it differ from a complete system failure?
+3. What is the CAP theorem, and what trade-off does a network partition introduce?
+4. What is the difference between strong consistency and eventual consistency?
+5. What is a cascading failure, and how can it spread between services?
+6. How do timeout, retry, circuit breaker, and fallback mechanisms differ?
+7. What is the circuit breaker pattern, and how do its closed, open, and half-open states work?
+8. What is the bulkhead pattern, and how does it isolate failures?
+9. What is exponential backoff, and why is jitter useful when retrying requests?
+10. How does rate limiting differ from limiting concurrent requests?
+11. What is idempotency, and why is it important when operations may be retried?
+12. What is a distributed transaction, and why is it more difficult to manage than a local transaction?
+13. What is two-phase commit, and what limitations does it introduce?
+14. What is the Saga pattern, and what is a compensating action?
+15. What is the transactional outbox pattern, and what problem does it solve?
+
+**Intermediate questions**
+
+16. How would you implement and configure a circuit breaker using Resilience4j in Spring Boot?
+17. How would you choose circuit breaker failure thresholds, observation windows, and recovery settings?
+18. Which failures should trigger retries, and which should fail immediately?
+19. How would you choose timeout and retry settings for a request that passes through several services?
+20. How does the order of retry and circuit breaker execution affect system behavior?
+21. How would you isolate downstream dependencies using separate thread pools or concurrency limits?
+22. How would you design a fallback that remains useful without hiding failures or returning misleading results?
+23. How would you implement rate limiting across multiple instances of a service?
+24. How do Saga orchestration and choreography differ, and when would you choose each?
+25. How would you choose between a Saga and two-phase commit?
+26. How would you implement an order-processing Saga involving inventory, payment, and shipping?
+27. How does a compensating action differ from rolling back a database transaction?
+28. How would you implement a transactional outbox in Spring Boot, including event publication and duplicate handling?
+29. How would you design idempotency keys, including who generates them, where they are stored, and how long they remain valid?
+30. What is CQRS, how does it relate to event sourcing, and when would their benefits justify the additional complexity?
+
+**Advanced and scenario-based questions**
+
+31. A downstream service becomes slow, and upstream retries multiply its traffic. How would you stop the retry storm and support recovery?
+32. Each service in a call chain retries independently. How would you prevent excessive total attempts and response times?
+33. A circuit breaker repeatedly switches between open and half-open states. How would you investigate and tune its behavior?
+34. Your primary dependency fails, and every request switches to a fallback dependency. How would you prevent the fallback from becoming overloaded?
+35. Two requests with the same idempotency key arrive simultaneously at different application instances. How would you ensure only one performs the operation?
+36. A client reuses an idempotency key with a different request payload. How should the system handle it?
+37. A payment succeeds, but the service crashes before returning a response. How would you allow a safe retry without charging the customer twice?
+38. An idempotency record expires before a delayed retry arrives. How would you handle the risk of duplicate processing?
+39. Two services must update related data, but a distributed database transaction is unavailable. How would you maintain business consistency?
+40. A Saga step fails, and its compensating action also fails. How would you recover and track the unresolved operation?
+41. An outbox publisher sends an event successfully but crashes before marking it as published. How would you handle the subsequent republishing?
+42. A database update succeeds, but search results or a CQRS read model remain stale. How would you manage the delay and detect failures to converge?
+43. A distributed lock expires while its original owner is still working. What can go wrong, and how would you prevent conflicting updates?
+44. During a network partition, how would you decide which operations remain available and which must reject or defer requests to preserve correctness?
+45. How would you test a distributed workflow against timeouts, duplicate requests, service crashes, and failed compensations?

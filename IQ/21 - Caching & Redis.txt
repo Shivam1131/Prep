@@ -1,0 +1,49 @@
+Category 21: Caching & Redis
+
+Next is **Category 21: Caching & Redis**.
+
+Below are **35 unique questions**, consolidated from your documents and ordered from **basic to advanced**.
+
+**Basic questions**
+
+1. What is caching, and how can it reduce response times and database load?
+2. When should you introduce caching, and what data should you avoid caching?
+3. What is the difference between a cache hit and a cache miss?
+4. How does a local in-memory cache differ from a distributed cache?
+5. What is Redis, and how does a Spring Boot application communicate with it?
+6. When would you choose Redis over Caffeine or a `ConcurrentHashMap`?
+7. What is time-to-live (TTL), and how would you choose an appropriate expiration period?
+8. How does expiration differ from eviction and explicit invalidation?
+9. How do least recently used (LRU) and least frequently used (LFU) eviction policies differ?
+10. Does Redis automatically reflect changes made to a database? How are cached values kept current?
+
+**Intermediate questions**
+
+11. How do cache-aside, write-through, and write-behind strategies work, and what are their trade-offs?
+12. How would you integrate Redis caching into a Spring Boot application, including connection settings and cache configuration?
+13. What are the differences between `@Cacheable`, `@CachePut`, and `@CacheEvict`?
+14. How would you design cache keys to distinguish method arguments, users, and tenants correctly?
+15. Why might `@Cacheable` fail to intercept a method call made from within the same class?
+16. A method annotated with `@Cacheable` executes on every request. What would you investigate?
+17. How would you choose between updating a cached value and evicting it after a database change?
+18. How would you implement a bounded, thread-safe in-memory cache with expiration?
+19. How would you implement an LRU cache with constant-time lookup and eviction while supporting concurrent access?
+20. What is cache penetration, and how would you handle repeated requests for nonexistent records?
+21. What is a cache stampede, and how does it differ from an ordinary cache miss?
+22. What happens when many cache entries expire simultaneously, and how would you reduce the resulting load?
+23. Which metrics would you monitor to determine whether caching is improving application performance?
+
+**Advanced and scenario-based questions**
+
+24. A database update succeeds, but users immediately receive an older cached value. Where could the consistency problem originate?
+25. A reader loads an old database value while another request updates the database and invalidates the cache. How would you prevent the reader from repopulating stale data?
+26. How would you coordinate cache invalidation across multiple application instances and microservices?
+27. How would you design caching and invalidation across multiple regions with different latency and consistency requirements?
+28. A frequently accessed key expires during peak traffic. How would you prevent thousands of requests from rebuilding it simultaneously?
+29. One Redis key receives disproportionately high traffic. How would you identify and mitigate the hot-key problem?
+30. Redis becomes unavailable. How should the application respond without overwhelming the database?
+31. Redis recovers with an empty cache after an outage. How would you rebuild the cache while controlling database load?
+32. Redis is serving requests successfully, but database utilization remains at 100%. What would you investigate?
+33. Introducing caching makes an application slower. What costs or configuration problems could explain this?
+34. An in-memory cache grows continuously and eventually causes an `OutOfMemoryError`. How would you diagnose and correct the design?
+35. A write-behind cache accepts an update, but persistence to the database fails. How would you handle retries, recovery, and the risk of data loss?

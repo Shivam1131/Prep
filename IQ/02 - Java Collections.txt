@@ -1,0 +1,69 @@
+Category 2: Java Collections
+
+Next is **Category 2: Java Collections**.
+
+Below are **55 unique questions**, consolidated from the questions and topics in both documents and ordered **Basic → Intermediate → Advanced**.
+
+**Basic — collection types and everyday usage**
+
+1. What is the difference between `Collection` and `Collections` in Java?
+2. When would you use an array instead of an `ArrayList`, and vice versa?
+3. How do `List` and `Set` differ in their handling of duplicates and ordering?
+4. What are the differences between `ArrayList` and `LinkedList`? When would you choose each?
+5. Does `ArrayList` maintain insertion order? How does that differ from maintaining sorted order?
+6. How do `HashMap`, `LinkedHashMap`, and `TreeMap` differ?
+7. What is the difference between `HashSet` and `TreeSet`?
+8. How does `HashMap` differ from `Hashtable`?
+9. What is the difference between `Comparable` and `Comparator`? Give a practical example.
+10. What are the different ways to iterate over a `HashMap`?
+11. How would you remove duplicates from a collection while preserving insertion order?
+12. Which collection would you use to process tasks by priority rather than arrival time?
+13. What is a `BlockingQueue`, and how does it differ from a regular `Queue`?
+14. What are concurrent collections, and when would you use them?
+
+**Intermediate — internal behavior and implementation**
+
+15. How does an `ArrayList` grow internally? What costs are associated with its growth?
+16. How do `HashMap.put()` and `HashMap.get()` work internally?
+17. How does `HashMap` handle collisions? What changed with Java 8, and when can a bucket become a tree?
+18. What are capacity, load factor, and resize threshold in a `HashMap`? What does the default load factor of `0.75` mean?
+19. What happens during a `HashMap` resize, and why can resizing be expensive?
+20. How do `HashMap`, `Hashtable`, and `ConcurrentHashMap` differ in their treatment of null keys and values?
+21. How does `HashSet` work internally, and how does it determine whether an element is a duplicate?
+22. How does `TreeMap` maintain sorted keys?
+23. What is `EnumMap`? When might it be preferable to a `HashMap`?
+24. How does `IdentityHashMap` differ from `HashMap` in its treatment of keys?
+25. How does `WeakHashMap` handle keys that are no longer strongly referenced? What limitations matter when considering it for a cache?
+26. Write code to sort custom objects using `Comparable`, then provide an alternative ordering using `Comparator`.
+27. How would you sort employees by salary and then by name?
+28. How would you sort a map by its keys? How would sorting by values differ?
+29. What happens when a `TreeSet` comparison returns zero for two different objects?
+30. Why can subtracting numeric values inside `compare()` or `compareTo()` produce incorrect ordering?
+31. What do interviewers mean by “fail-fast” and “fail-safe” iterators? Distinguish fail-fast, snapshot, and weakly consistent iteration.
+32. How can `ConcurrentModificationException` occur in a single-threaded application?
+33. How can you safely remove elements while iterating over a collection?
+34. How does `Collections.synchronizedList()` work? What precautions are needed when iterating over it?
+35. How does `ConcurrentHashMap` achieve thread safety internally? How did its implementation change in Java 8?
+36. How does `Collections.synchronizedMap()` differ from `ConcurrentHashMap`? Does synchronizing a normal map make them equivalent?
+37. How does `CopyOnWriteArrayList` work? Which read/write patterns make it suitable or unsuitable?
+38. How can a bounded `BlockingQueue` help when producers generate work faster than consumers process it?
+
+**Advanced — correctness, performance, and practical scenarios**
+
+39. What can go wrong if you modify an object after using it as a `HashMap` key?
+40. What happens if every key in a `HashMap` returns the same hash code? How does this affect performance?
+41. A `HashSet` appears to contain duplicate business objects. How would you investigate?
+42. What can happen when multiple threads read and modify the same ordinary `HashMap`?
+43. Does using `ConcurrentHashMap` automatically make a sequence such as “check whether a key exists, then insert” atomic? How would you implement it safely?
+44. Two threads call `computeIfAbsent()` for the same key. What behavior would you expect from `ConcurrentHashMap`, and how does this relate to avoiding duplicate expensive computations?
+45. Does storing a mutable object in `ConcurrentHashMap` make subsequent changes to that object thread-safe? Explain the remaining risks.
+46. Which collection would you choose when you need sorted key-value data with concurrent access?
+47. Which collection would you choose for a non-blocking, thread-safe queue?
+48. A `HashMap` containing millions of entries becomes slow. How would you investigate collisions, resizing, key behavior, and memory usage?
+49. You know that a collection will hold approximately ten million records. How would you choose its implementation and initial capacity?
+50. You need to remove millions of matching elements from an `ArrayList`. How would you do this efficiently?
+51. A developer claims that `LinkedList` is always faster for insertion. How would you evaluate that claim for a real workload?
+52. A `CopyOnWriteArrayList` causes high allocation rates and garbage-collection pressure. What would you investigate and change?
+53. How would you organize collections to retain only the latest 100 events for each user?
+54. A collection holding millions of objects causes `OutOfMemoryError`. How would you investigate retention, unnecessary data, and collection overhead?
+55. How would you choose collections for a high-volume application when lookup speed, ordering, memory usage, update frequency, and concurrent access impose competing requirements?

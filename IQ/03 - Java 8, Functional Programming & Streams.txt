@@ -1,0 +1,91 @@
+Category 3: Java 8, Functional Programming & Streams
+
+Next is **Category 3: Java 8, Functional Programming & Streams**.
+
+Below are **75 unique questions and coding exercises**, consolidated from both documents and ordered **Basic → Intermediate → Advanced**. Closely related variations are grouped together.
+
+For coding exercises, use the **Stream API** unless the question asks for a comparison.
+
+**Basic — functional programming and API foundations**
+
+1. Why were lambda expressions introduced in Java? What problems do they solve?
+2. What is a functional interface? Is the `@FunctionalInterface` annotation mandatory?
+3. Can a functional interface contain default and static methods?
+4. Can a lambda expression be used without a functional interface? Explain its target type.
+5. What are `Predicate`, `Function`, `Consumer`, and `Supplier`? Give a practical example of each.
+6. How does a lambda expression differ from an anonymous class?
+7. What is a method reference? What does the `::` operator mean?
+8. Refactor a pre–Java 8 anonymous-class implementation into a lambda expression and, where appropriate, a method reference.
+9. What is the Stream API? How does a stream differ from a collection?
+10. What is the difference between intermediate and terminal operations? Give examples.
+11. How do `filter()` and `map()` differ?
+12. How do `map()` and `flatMap()` differ? Give a practical example.
+13. What does lazy evaluation mean in a stream pipeline?
+14. Can a stream be reused after a terminal operation?
+15. How do `limit()` and `skip()` work?
+16. What problem does `Optional` solve? How does an empty `Optional` differ from a null reference?
+17. What is the difference between `Optional.isPresent()` and `Optional.ifPresent()`?
+18. How do `orElse()` and `orElseGet()` differ?
+19. How do `Date`, `LocalDate`, and `LocalDateTime` differ?
+20. When would you use `ZonedDateTime`?
+21. How would you convert a date string into a `LocalDate`?
+22. What makes the Java date/time API suitable for concurrent use?
+23. Filter even or odd numbers from a list, transform the selected numbers, and calculate their sum.
+24. Remove duplicate numbers from a list and sort the result in ascending or descending order.
+25. Calculate the sum, minimum, maximum, average, and count of a list of numbers.
+
+**Intermediate — operations, collectors, and coding**
+
+26. How do `findFirst()` and `findAny()` differ? When would you choose each?
+27. What is the difference between `forEach()` and `forEachOrdered()`?
+28. What is `peek()` intended for? How would you use it while investigating a stream pipeline?
+29. How does `reduce()` work? Demonstrate it with a numerical aggregation.
+30. How does `collect()` work, and how does it differ from `reduce()`?
+31. What is the difference between `groupingBy()` and `partitioningBy()`?
+32. Where should `Optional` be used in an API, and when should it be avoided—for example, in fields or parameters?
+33. Is `Optional` serializable? What implications does this have for its use?
+34. Find duplicate elements in a list and return each duplicate only once.
+35. Calculate character frequencies in a string and word frequencies in a sentence.
+36. Find the first repeated and first non-repeated character in a string while preserving encounter order.
+37. Find the longest string in a list.
+38. Reverse a string, and separately reverse each word in a sentence while preserving word order.
+39. Determine whether two strings are anagrams.
+40. Remove duplicate characters from a string while preserving their original order.
+41. Sort the characters in a string.
+42. Count vowels and consonants in a string.
+43. Find all numbers in a list whose decimal representation starts with `1`.
+44. Find the nth-highest distinct number in a list. Handle duplicates and insufficient distinct values.
+45. Retrieve the second and third elements of a stream.
+46. Find the common elements between two lists.
+47. Merge two lists or arrays into a sorted result containing unique elements.
+48. Flatten a nested list and remove duplicates from the flattened result.
+49. Partition a list of integers into even and odd numbers.
+50. Filter palindrome words from a list.
+51. Find employees whose salary exceeds a threshold, and retrieve the first matching employee.
+52. Sort employees by salary and then by name using a stream pipeline.
+53. Convert employee names into a comma-separated string.
+54. Find the youngest and oldest employees.
+55. Group employees by department and calculate each department’s employee count and salary statistics.
+56. Find groups of employees who have the same salary.
+57. Partition employees according to whether their salary exceeds a specified threshold.
+58. Convert `List<Employee>` into a map keyed by employee ID. Define how duplicate IDs should be handled.
+59. Group names by their first letter and count the names in each group.
+60. Calculate total revenue per customer or total transaction value per category.
+61. Find employees who joined after a specified date.
+
+**Advanced — nested aggregation, correctness, and performance**
+
+62. Find the highest-paid and lowest-paid employee in each department.
+63. Find the nth-highest-paid employee in each department. Explain how you handle equal salaries.
+64. Find employees whose salary exceeds their own department’s average.
+65. Find the department with the highest average salary and, separately, the department with the most employees.
+66. Group employees by department and then by designation or gender using nested collectors.
+67. Flatten nested employee/project lists and produce a consolidated result.
+68. Find the top three most frequently occurring elements in a list, with an explicit rule for ties.
+69. Implement a custom collector. Explain its supplier, accumulator, combiner, finisher, and characteristics.
+70. How do sequential and parallel streams differ? When should parallel streams be avoided?
+71. A parallel-stream pipeline produces inconsistent results. How would you investigate shared mutable state, side effects, and ordering assumptions?
+72. How would you choose between `parallelStream()` and `ExecutorService` for parallel processing?
+73. How would you process a large dataset using streams without creating excessive intermediate objects or retaining unnecessary results?
+74. How would you compare a stream implementation with a traditional loop for readability, allocation, and execution performance?
+75. Calculate total employee salaries efficiently. Compare a boxed stream, a primitive stream, and sequential versus parallel execution.

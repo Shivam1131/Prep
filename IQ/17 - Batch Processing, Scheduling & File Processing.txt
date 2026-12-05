@@ -1,0 +1,29 @@
+Category 17: Batch Processing, Scheduling & File Processing
+
+Next is **Category 17: Batch Processing, Scheduling & File Processing**.
+
+The documents contain a smaller, scenario-focused set for this topic. Below are **15 consolidated questions**, ordered **Basic → Intermediate → Advanced**.
+
+**Basic — processing and scheduling fundamentals**
+
+1. What is batch processing, and when would you choose it over processing work within an individual API request?
+2. How can Spring Batch help process millions of records?
+3. Does processing a large file require loading the entire file into memory? Explain the alternatives.
+4. What happens when two `@Scheduled` methods become eligible to run at the same time? Which scheduler settings affect their execution?
+
+**Intermediate — efficient processing and execution**
+
+5. How would you process a 5 GB CSV file without causing `OutOfMemoryError`?
+6. How would you batch incoming events, calculate aggregates, and write the results efficiently to a database?
+7. How would you choose a batch size while balancing memory usage, database load, and recovery cost?
+8. A scheduled job runs once locally but executes five times after deployment to five instances. Why does this happen?
+9. For heavy file processing, how would you decide whether the user should wait or the work should continue in the background?
+10. What challenges would you test for in large-file upload and processing workflows, including interrupted uploads and malformed input?
+
+**Advanced — recovery, coordination, and scale**
+
+11. A job processes nine million of ten million records and then crashes. How would you resume safely without unnecessarily repeating completed work?
+12. How would you coordinate a scheduled job across multiple application instances to prevent concurrent duplicate execution?
+13. The instance running a coordinated job fails halfway through. How would another instance take over while preventing duplicate business effects?
+14. A batch job works with 50 GB of data but performs poorly with 1 TB despite no code changes. What resource and algorithmic limits would you investigate?
+15. Design a distributed job scheduler supporting recurring jobs, execution tracking, retries, and recovery after worker failure. How would you define its execution guarantees?

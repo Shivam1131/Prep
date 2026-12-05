@@ -1,0 +1,24 @@
+Category 29: Frontend Development
+
+Next is **Category 29: Frontend Development**.
+
+Frontend coverage is limited in your documents. Below are **10 unique questions**, consolidated and ordered from **basic to advanced**. Related React symptoms are grouped, and broad topics are expanded into concrete questions.
+
+**Basic questions**
+
+1. How does a frontend application communicate with backend services in a microservices architecture, and what role can an API gateway play?
+2. What are Observables and subscribers in Angular, and how are they used to receive asynchronous data?
+3. What is a JavaScript closure, and how does a function retain access to variables from its surrounding scope?
+4. How does the JavaScript event loop coordinate synchronous code, promises, and timer callbacks?
+
+**Intermediate questions**
+
+5. A React component keeps re-rendering indefinitely. How would you investigate state updates and effect dependencies?
+6. Why might a React useEffect execute multiple times or an API call fire twice after page load? How would you distinguish development behavior from an application bug?
+7. React state appears to change, but the UI does not update. What would you investigate about state mutation, object identity, and component rendering?
+8. Write a JavaScript function that returns the length of the longest substring without repeating characters. Explain your sliding-window approach and its time and space complexity.
+
+**Advanced and scenario-based questions**
+
+9. How can closures and asynchronous callback ordering cause stale values or unexpected behavior in a frontend application? Give an example and explain how you would diagnose and fix it.
+10. How would you design a scalable frontend architecture, including component boundaries, state ownership, API integration, and performance as the application grows?

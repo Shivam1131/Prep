@@ -1,0 +1,89 @@
+Category 5: Multithreading, Concurrency & Async Programming
+
+Next is **Category 5: Multithreading, Concurrency & Async Programming**.
+
+Below are **75 unique questions**, consolidated from both documents and ordered **Basic → Intermediate → Advanced**.
+
+**Basic — threads and concurrency fundamentals**
+
+1. What is multithreading, and when is it useful?
+2. What is the difference between a process and a thread?
+3. How does concurrency differ from parallelism?
+4. How do extending `Thread` and implementing `Runnable` differ?
+5. What is the difference between `Runnable` and `Callable`?
+6. Explain the Java thread lifecycle. How do `NEW`, `RUNNABLE`, `BLOCKED`, `WAITING`, and `TIMED_WAITING` differ?
+7. How are threads scheduled? Does a thread being `RUNNABLE` mean it is currently executing?
+8. What is the difference between a daemon thread and a user thread?
+9. What is thread safety? What approaches can make shared code or data thread-safe?
+10. What is a race condition? Demonstrate one with a shared counter.
+11. How can immutable objects simplify concurrent programming?
+12. What is synchronization, and why is it needed?
+13. What is an intrinsic lock? How does Java associate it with an object?
+14. How does a synchronized method differ from a synchronized block?
+15. What does `volatile` guarantee, and what does it not guarantee?
+16. What is `AtomicInteger`, and when would you use it?
+17. How do `wait()`, `sleep()`, and `join()` differ?
+18. What are the roles of `wait()`, `notify()`, and `notifyAll()`?
+19. What is a deadlock? How does it differ from livelock and starvation?
+20. What is a thread pool, and why use one instead of creating a thread for every task?
+21. What is `ExecutorService`?
+22. What is a `Future`? Does calling `Future.get()` block?
+23. What additional capabilities does `CompletableFuture` provide compared with `Future`?
+24. What is `ThreadLocal`, and where would you use it?
+
+**Intermediate — synchronization, executors, and asynchronous composition**
+
+25. What is the Java Memory Model, and how does it affect visibility and ordering between threads?
+26. What is a happens-before relationship? Give practical examples.
+27. Why does declaring a counter `volatile` not make `count++` thread-safe?
+28. What is compare-and-swap, and how do atomic operations use it?
+29. When would you choose an atomic variable over synchronization?
+30. What does reentrancy mean? How does `ReentrantLock` support it?
+31. How does `ReentrantLock` differ from `synchronized`? When would its additional controls be useful?
+32. When would you use `tryLock()` instead of waiting indefinitely for a lock?
+33. What is lock fairness, and what trade-offs does it introduce?
+34. How do coarse-grained and fine-grained locking differ?
+35. How does `ReentrantReadWriteLock` differ from `ReentrantLock`? When might a read/write lock hurt performance?
+36. What is `StampedLock`, and how does optimistic reading work?
+37. What are condition variables, and how do they support coordination between threads?
+38. How does `CountDownLatch` differ from `CyclicBarrier`?
+39. What is a `Semaphore`, and how would you use it to limit concurrent access?
+40. What is a `Phaser`, and when would you choose it?
+41. Implement two threads that print odd and even numbers alternately.
+42. Implement a producer–consumer workflow with correct coordination and shutdown behavior.
+43. Explain the main components of `ThreadPoolExecutor`: core size, maximum size, work queue, keep-alive time, and rejection policy.
+44. How do fixed, cached, and single-thread executors differ? What workload suits each?
+45. What happens when an executor’s queue fills up? How would you choose a rejection policy?
+46. How do `execute()` and `submit()` differ, particularly when a task throws an exception?
+47. How would you shut down an executor safely while accounting for queued and running tasks?
+48. What is `ForkJoinPool`, and how does work stealing operate?
+49. How would you choose between fork/join tasks and a `CompletableFuture` pipeline?
+50. How do `thenApply()` and `thenCompose()` differ?
+51. How do `thenCombine()` and `allOf()` differ when coordinating asynchronous results?
+52. How do `CompletableFuture.get()` and `join()` differ?
+53. How would you handle and propagate exceptions through a `CompletableFuture` chain?
+54. How would you apply timeouts to asynchronous operations?
+55. How would you control which executor runs `CompletableFuture` tasks and continuations?
+
+**Advanced — correctness, workload design, and production diagnosis**
+
+56. How would you size an executor differently for CPU-bound and I/O-bound workloads?
+57. What happens when blocking operations run inside a shared `ForkJoinPool` or `CompletableFuture` executor? How would you isolate such work?
+58. An API receives 100 records, but its executor has eight worker threads. How would you process every record and return only after all required work completes?
+59. Five downstream API calls must complete within a two-second overall deadline. How would you coordinate them and handle partial failures?
+60. What happens when a thread is interrupted but the code ignores the interruption? How should cancellation-aware code behave?
+61. A thread acquires a `ReentrantLock` and throws an exception before unlocking it. What happens, and how should the code be structured?
+62. Why does double-checked locking require `volatile`?
+63. How can `ThreadLocal` cause memory retention or leak data between tasks in a thread pool? How would you prevent this?
+64. What is false sharing, and how can it affect otherwise independent concurrent operations?
+65. What does lock-free programming mean? How does it differ from merely avoiding an explicit `synchronized` block?
+66. How would you implement a thread-safe in-memory cache while keeping contention low?
+67. How would you choose between a bounded platform-thread pool, virtual threads, and `CompletableFuture` composition for a workload?
+68. After adopting virtual threads, how would you limit access to scarce resources such as database connections or external APIs?
+69. Adding a synchronized block causes a major throughput drop. How would you identify the bottleneck and reduce contention?
+70. Increasing a thread pool from 50 to 500 threads makes the application slower. What possible causes would you investigate?
+71. An executor’s queue keeps growing while CPU usage remains low. How would you distinguish blocked workers, downstream bottlenecks, and pool-configuration issues?
+72. A submitted task never appears to run, and no error is logged. How would you investigate rejection, queuing, task dependencies, and hidden exceptions?
+73. A thread dump shows hundreds of `BLOCKED` threads. What can you conclude, and what additional evidence would you need?
+74. How would you detect a production deadlock and change the locking design to prevent recurrence?
+75. CPU usage suddenly reaches 100%. How would you identify the responsible threads and distinguish useful computation from spinning or excessive contention?

@@ -1,0 +1,51 @@
+Category 4: Modern Java Features
+
+Next is **Category 4: Modern Java Features**.
+
+Below are **35 unique questions**, consolidated from the questions and topics in both documents and ordered **Basic → Intermediate → Advanced**.
+
+**Basic — features and their purpose**
+
+1. Which important features became available between Java 8, Java 11, Java 17, and Java 21? Which have you used?
+2. What are text blocks, and when would you use them instead of ordinary string literals?
+3. What is a Java record? How does it differ from a traditional POJO?
+4. Which fields, constructors, accessors, and methods does Java generate for a record?
+5. When would you choose a record for a DTO, API response, or event message?
+6. What are sealed classes, and what problem do they solve?
+7. How does a sealed class differ from a final class?
+8. What is pattern matching for `instanceof`? How does it simplify type checks and casts?
+9. How does pattern matching improve `switch`?
+10. What are record patterns, and how do they simplify extracting record components?
+11. What are sequenced collections? What problem do they address?
+12. What benefits do sequenced maps provide?
+13. What are virtual threads, and how do they differ from platform threads?
+14. What capabilities did the Java 11 HTTP Client introduce?
+15. Which newer String and File APIs have you used to simplify older Java code?
+
+**Intermediate — implementation and feature selection**
+
+16. Convert a conventional data-carrier class into a record. What boilerplate disappears, and what behavior must you preserve?
+17. Does a record guarantee deep immutability when its components refer to mutable objects?
+18. When should you avoid using a record—for example, for mutable models, inheritance requirements, or lifecycle-driven objects?
+19. Can a record be used as a JPA entity? What language and persistence requirements must you consider?
+20. Given classes `A`, `B`, `C`, and `D`, where `B` and `C` extend `A`, and `D` extends `C`, implement a sealed hierarchy that expresses these relationships.
+21. How would you use sealed classes to represent a restricted set of domain states or outcomes?
+22. Refactor business logic containing repeated type checks and casts using pattern matching.
+23. Demonstrate a record pattern that extracts components from a record and uses them in a `switch`.
+24. What are unnamed patterns and variables? When would ignoring a component or variable improve readability?
+25. Demonstrate accessing the first and last elements and obtaining a reversed view through sequenced collection APIs.
+26. How was random-number generation enhanced in Java 17? When would the additional algorithm choices matter?
+
+**Advanced — adoption, limitations, and migration**
+
+27. Where would virtual threads improve an existing backend application, and where would you avoid them?
+28. Why do virtual threads not eliminate the need for synchronization?
+29. What is virtual-thread pinning in Java 21? How would you identify its effect on an application?
+30. What is the Vector API intended to do? What kinds of computations could benefit from it?
+31. What problems does the Foreign Function & Memory API solve? Describe a practical interaction with native code or memory.
+32. Which garbage-collection improvements would you evaluate when upgrading a Java application, and how would you measure their effect?
+33. How would you refactor a legacy Java 7 or Java 8 application to use Java 17 or later while preserving behavior?
+34. How would you justify a Java-version upgrade to your team? Consider compatibility, maintainability, performance, dependencies, and migration effort.
+35. How would you distinguish finalized, preview, and incubating features when deciding what to adopt in production?
+
+**Version clarification:** Some posts mix feature availability with finalization. Pattern matching for `switch` became permanent in Java 21; unnamed patterns and variables were preview features there. The Foreign Function & Memory API was finalized in Java 22. These distinctions matter when answering version-specific questions. [Java 21 language changes](https://docs.oracle.com/en/java/javase/21/language/java-language-changes-release.html), [JDK 22 release notes](https://www.oracle.com/java/technologies/javase/22-relnote-issues.html).

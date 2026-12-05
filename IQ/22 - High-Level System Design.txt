@@ -1,0 +1,64 @@
+Category 22: High-Level System Design
+
+Next is **Category 22: High-Level System Design**.
+
+Below are **50 unique questions**, consolidated from your documents and ordered from **basic to advanced**. Topic-only entries have been expanded into concrete interview questions.
+
+**Basic questions**
+
+1. How would you clarify functional requirements, expected traffic, latency, and availability before designing a system?
+2. How would you estimate request throughput, storage needs, and peak capacity?
+3. How would you choose which components to cache, partition, or replicate?
+4. How would you choose between SQL and NoSQL based on access patterns and consistency requirements?
+5. How would you identify the first bottleneck in a design if traffic increased by 100 times?
+6. How would you design a URL shortener, including short-code generation, collision handling, storage, and redirects?
+7. How would you design a Pastebin-like service with text storage, shareable links, and expiration?
+8. How would you design a library management system supporting catalog search, borrowing, returns, and reservations?
+9. How would you design a voting or polling platform that prevents duplicate votes and displays results?
+10. How would you design an online quiz platform supporting timed attempts, answer submission, and scoring?
+11. How would you design an expense-sharing application that tracks expenses and calculates balances?
+12. How would you design a hotel booking system supporting availability searches, reservations, and cancellations?
+
+**Intermediate questions**
+
+13. How would you design a ticket-booking system with temporary seat reservations and protection against double booking?
+14. How would you design an e-commerce checkout system coordinating orders, inventory, payments, and notifications?
+15. How would you design an inventory service that handles concurrent purchases of limited-stock items?
+16. How would you design an order-history service supporting millions of reads and writes per day?
+17. How would you design a notification platform supporting email, SMS, push, and in-app messages?
+18. How would you design a real-time chat application with message history, delivery status, and offline users?
+19. How would you design a friend or connection-request system with concurrent requests and real-time updates?
+20. How would you design a social-media news feed, including feed generation and pagination?
+21. How would you design a news aggregator that collects, deduplicates, and serves articles from multiple sources?
+22. How would you design an e-commerce search system supporting filters and faceted search?
+23. How would you design a search autocomplete service with low latency and frequently updated suggestions?
+24. How would you design a leaderboard supporting frequent score updates and top-K queries?
+25. How would you design a food-delivery platform with live order and delivery tracking?
+26. How would you design a ride-hailing platform with location updates, nearby-driver search, and ride matching?
+27. How would you design a distributed task queue with scheduling, retries, and worker failure recovery?
+28. How would you design a large-file upload service with resumable uploads and asynchronous processing?
+29. How would you design an audit logging system that captures database changes and supports investigation?
+30. How would you design a feature-flag and configuration service that distributes changes across applications?
+31. How would you design a scalable authentication service supporting multiple applications and session revocation?
+32. How would you design a multi-tenant application where tenants use separate databases?
+
+**Advanced questions**
+
+33. How would you design a payment-processing platform handling 10,000 transactions per second while preventing duplicate financial effects?
+34. How would you design a flash-sale platform serving 10 million users while preventing overselling and protecting downstream services?
+35. How would you design a global rate limiter that enforces quotas across regions?
+36. How would you design a distributed key-value store with partitioning, replication, failover, and configurable consistency?
+37. How would you design a multi-region database architecture, including replication, conflict handling, and regional failover?
+38. How would you design a distributed messaging platform with durable storage, ordering, replay, and consumer scaling?
+39. How would you design a distributed coordination service supporting leader election and locking during failures?
+40. How would you design a collaborative document editor supporting concurrent edits, reconnection, and conflict resolution?
+41. How would you design a video-streaming platform covering uploads, transcoding, storage, and playback delivery?
+42. How would you design distributed object storage supporting large files, metadata management, replication, and recovery?
+43. How would you design a global CDN, including content placement, cache invalidation, and origin protection?
+44. How would you design a web crawler and search-indexing pipeline that handles duplicate pages and changing content?
+45. How would you design a recommendation platform that combines historical behavior with recent user activity?
+46. How would you design a real-time fraud-detection system that evaluates transactions within a strict latency budget?
+47. How would you design an ad-serving and bidding platform supporting high request volume and low-latency decisions?
+48. How would you design a metrics and alerting platform for monitoring service-level objectives across thousands of services?
+49. How would you design a transaction-feed service supporting high write volume, ordered history, and efficient pagination?
+50. How would you evolve an application to handle one million requests per minute while maintaining availability during traffic spikes and dependency failures?

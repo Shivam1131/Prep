@@ -1,0 +1,29 @@
+Category 26: Backend Testing & Code Quality
+
+Next is **Category 26: Backend Testing & Code Quality**.
+
+The documents contain a smaller set of questions for this category. Below are **15 unique questions**, with broad testing topics expanded into practical questions and ordered from **basic to advanced**.
+
+**Basic questions**
+
+1. What is a unit test, and how does it differ from an integration test?
+2. What is the test pyramid, and how does it guide the balance between unit, integration, and end-to-end tests?
+3. What is code coverage, and what does line coverage measure?
+4. How does dependency injection make backend code easier to test?
+5. How would you write a unit test for a Java service method, including setup, execution, and assertions?
+
+**Intermediate questions**
+
+6. How would you use Mockito to verify that a dependency method was called exactly twice?
+7. In what situations has PowerMock been used, and what alternatives or design changes would you consider before introducing it?
+8. Would you use reflection to test a private method? What trade-offs and alternatives would you consider?
+9. A build fails because code coverage is below the required threshold. How would you identify meaningful missing tests and improve coverage?
+10. How would you perform functional testing of a newly developed API before handing it over to QA?
+11. How would you perform data-driven API testing in Postman using multiple inputs and expected outcomes?
+
+**Advanced and scenario-based questions**
+
+12. A service has high line coverage but still contains important business-logic defects. What weaknesses would you look for in its tests?
+13. How would you test a distributed transaction or Saga, including partial failures, compensating actions, retries, and idempotency?
+14. How would you test a file-upload API for large files, malformed input, interrupted uploads, and resource limits?
+15. How would you maintain code quality across a backend team through reviews, automated checks, testing practices, and shared standards?

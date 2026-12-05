@@ -1,0 +1,29 @@
+Category 33: Banking & Payment Domain Knowledge
+
+Next is **Category 33: Banking & Payment Domain Knowledge**.
+
+Below are **15 unique questions**, consolidated from the banking topics and payment scenarios in your documents and ordered from **basic to advanced**. Broad source topics have been expanded into concrete questions.
+
+**Basic questions**
+
+1. Explain a banking or payments project you worked on, including its business purpose, main workflows, and your responsibilities.
+2. How does a UPI payment work, and which participants are involved from initiation to confirmation?
+3. How does NEFT work, and how does it differ from RTGS?
+4. How does FASTag payment processing work, and which systems participate in a toll transaction?
+5. How would you distinguish accepting a payment request, confirming its outcome, and settling the payment?
+
+**Intermediate questions**
+
+6. Walk through a payment or RTGS workflow in your application, including downstream API calls and transaction-status updates.
+7. How would you integrate UPI, card, and net-banking payment methods while preserving their different processing requirements?
+8. How would you validate and process payment-provider webhooks, including authenticity checks, duplicate notifications, and delayed updates?
+9. How would you make a payment or RTGS API idempotent so retries do not create multiple financial transactions?
+10. How would you test a critical banking workflow end to end, including successful payments, failures, timeouts, and recovery?
+
+**Advanced and scenario-based questions**
+
+11. A payment succeeds at the provider, but your application times out before receiving confirmation. How would you determine the outcome and avoid charging the customer again?
+12. Money is debited from the source account, but the corresponding credit fails. How would you track, recover, and communicate the incomplete transfer?
+13. Two concurrent withdrawal requests target the same account balance. How would you prevent an incorrect balance or an unauthorized overdraft across application instances?
+14. How would you design a payment or NEFT processing system that handles high transaction volume while preserving correctness, auditability, and recoverability?
+15. A banking application becomes slow during a payment workflow. How would you identify the bottleneck while checking whether transactions are delayed, failed, or left in an uncertain state?

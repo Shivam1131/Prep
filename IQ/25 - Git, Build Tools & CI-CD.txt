@@ -1,0 +1,29 @@
+Category 25: Git, Build Tools & CI/CD
+
+Next is **Category 25: Git, Build Tools & CI/CD**.
+
+The documents contain a smaller set of questions for this category. Below are **15 unique questions**, with broad pipeline topics expanded into practical questions and ordered from **basic to advanced**.
+
+**Basic questions**
+
+1. What is a Maven build, and what steps are involved in turning Java source code into a deployable artifact?
+2. What is a Git branching strategy, and why does a team need one?
+3. What does git cherry-pick do, and when would you use it?
+4. How do continuous integration, continuous delivery, and continuous deployment differ?
+5. What is a CI/CD pipeline, and what are its typical stages?
+6. How does a Jenkins pipeline work?
+
+**Intermediate questions**
+
+7. What happens from a developer pushing code to Git until a Spring Boot application is deployed to production?
+8. How would you design a GitLab CI/CD pipeline for building, testing, packaging, and deploying a Java application?
+9. How would you choose a branching strategy that supports feature development, releases, and urgent production fixes?
+10. How would you configure a Jenkins pipeline to run Selenium tests and publish their results?
+11. How would you organize build artifacts and environment-specific configuration so the same tested application version can be promoted between environments?
+
+**Advanced and scenario-based questions**
+
+12. A GitLab CI/CD pipeline fails. How would you identify whether the failure comes from source code, dependencies, runner configuration, credentials, or the deployment environment?
+13. A build succeeds locally but fails in CI. How would you compare tool versions, dependency resolution, environment variables, and build commands?
+14. Automated tests fail intermittently in CI but pass when rerun. How would you investigate flaky tests without allowing retries to hide genuine defects?
+15. How would you design a pipeline for safe production releases, including validation gates, deployment checks, artifact traceability, and rollback?

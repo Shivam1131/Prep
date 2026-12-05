@@ -1,0 +1,49 @@
+Category 31: Spring AI & Generative AI Integration
+
+Next is **Category 31: Spring AI & Generative AI Integration**.
+
+Below are **35 unique questions**, consolidated from your documents and ordered from **basic to advanced**. Overlapping questions are merged; version-dependent capabilities should be discussed for the Spring AI version you use.
+
+**Basic questions**
+
+1. What is Spring AI, and what problems does it solve for Java application developers?
+2. How would you compare Spring AI with LangChain4j?
+3. Which model providers does your chosen Spring AI version support, and how would you select one for an application?
+4. What is ChatClient, and how would you use it to interact with a chat model?
+5. What is a PromptTemplate, and how does it help construct prompts with dynamic inputs?
+6. How do system messages and user messages differ?
+7. What is conversation memory, and how would you manage chat history in Spring AI?
+8. What are embeddings, and how do they represent semantic relationships?
+9. What is a vector database, and how does semantic search use it?
+10. What is retrieval-augmented generation (RAG), and how does it combine retrieval with model generation?
+11. What are AI tools, and how does tool calling work?
+12. What is an AI agent, and how does it differ from a predefined workflow?
+
+**Intermediate questions**
+
+13. How would you integrate OpenAI with Spring AI and configure model access in a Spring Boot application?
+14. When would you choose Spring AI over using a model provider's SDK directly?
+15. How would you choose between pgvector, Chroma, and Milvus for a vector store?
+16. How would you ingest documents into a vector store, including extraction, chunking, embedding, and metadata?
+17. How would you stream model responses to a client application?
+18. How would you request structured JSON output and validate it before using it in application logic?
+19. What is Model Context Protocol (MCP), and how would you use the MCP capabilities available in your Spring AI version?
+20. How would you expose an external API as a tool and handle its arguments, results, and failures?
+21. How would you build a multi-step AI workflow that combines model calls and application operations?
+22. How would you reduce token usage while preserving response quality and relevant context?
+23. How would you cache AI responses, and how would you decide which responses are safe and useful to reuse?
+24. How would you handle model-provider rate limits, timeouts, and transient failures?
+25. How would you monitor an AI application, including model-call latency, errors, token usage, cost, and output quality?
+
+**Advanced and scenario-based questions**
+
+26. What is prompt injection, and how would you limit the influence of untrusted user input, retrieved documents, and tool results?
+27. How would you reduce hallucinations, detect unsupported claims, and handle cases where reliable information is unavailable?
+28. When would you choose RAG instead of fine-tuning, and what factors would guide that decision?
+29. How would you secure an AI application, including sensitive data handling, access to retrieved content, and authorization for tool actions?
+30. How would you integrate Spring AI into an existing microservice while controlling latency, costs, and dependency failures?
+31. How would you design an enterprise chatbot with conversation memory, access-controlled knowledge retrieval, and source references?
+32. How would you build an AI-powered document search system and evaluate the relevance of its results?
+33. How would you prevent a multi-step AI workflow from repeating actions, running indefinitely, or exceeding its execution budget?
+34. Describe a production challenge you faced while integrating an LLM. How did you diagnose it and verify the improvement?
+35. How would you design a scalable Spring AI application, covering model access, retrieval, tool execution, observability, security, and failure recovery?

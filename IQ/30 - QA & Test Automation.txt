@@ -1,0 +1,49 @@
+Category 30: QA & Test Automation
+
+Next is **Category 30: QA & Test Automation**.
+
+Below are **35 unique questions**, consolidated from your documents and ordered from **basic to advanced**.
+
+**Basic questions**
+
+1. What does a test plan contain, and how does it differ from a test strategy?
+2. How would you create manual test cases using equivalence partitioning and boundary-value analysis?
+3. What is defect leakage, and how would you calculate and interpret it?
+4. Which Selenium 4 features have you used, and what problems did they solve?
+5. How does the Page Object Model relate to Selenium PageFactory?
+6. How would you choose between XPath and CSS selectors for locating elements?
+7. How would you use XPath functions such as contains(), starts-with(), and normalize-space()?
+8. What is the difference between Selenium's Action interface and Actions class?
+9. What does TestNG's invocationCount do?
+10. What are JMeter Thread Groups and Listeners, and how are they used in a performance test?
+
+**Intermediate questions**
+
+11. How would you wait for an element to become visible, and when would you use a FluentWait with customized polling and ignored exceptions?
+12. Write Selenium code to switch between multiple browser windows and return to the original window.
+13. How would you locate and interact with elements inside a shadow DOM?
+14. How would you handle elements whose attributes change dynamically?
+15. What causes ElementClickInterceptedException, and how would you investigate and resolve it?
+16. How would you handle a browser authentication prompt in a Selenium test?
+17. How would you automate a file upload, and when might a tool such as AutoIt be needed?
+18. How would you disable image loading for a Selenium test, and what effect could that have on test validity?
+19. How would you use TestNG groups to execute only regression tests?
+20. How would you rerun failed TestNG tests while preserving visibility into the original failures?
+21. What is TestNG's IAnnotationTransformer, and how would you implement its transform method for a practical use case?
+22. How do a Cucumber Scenario Outline with an Examples table and a step-level DataTable differ?
+23. How would you use tagged conditional hooks and control the execution order of Cucumber hooks?
+24. How would you add custom reports using Extent Reports or Allure, including useful failure evidence?
+25. How would you configure Log4j2 levels and appenders to make an automation framework easier to troubleshoot?
+26. What is the role of an ObjectMapper in REST Assured, and how would you serialize request objects and deserialize responses?
+27. How would you write Postman assertions for response status codes and diagnose an unexpected 405 response?
+
+**Advanced and scenario-based questions**
+
+28. How would you run Cucumber scenarios in parallel without sharing mutable test data or browser sessions?
+29. Why is ThreadLocal used in some Selenium frameworks, and how would you manage WebDriver creation and cleanup safely?
+30. Selenium tests fail intermittently. How would you distinguish synchronization problems, unstable locators, shared state, and environment failures?
+31. How would you structure Playwright integration tests so they remain isolated, maintainable, and easy to diagnose?
+32. Playwright tests pass locally but fail intermittently in CI. How would you use failure evidence to identify and fix the cause?
+33. How have you used Java collections and streams in an automation framework, and why were those choices appropriate?
+34. How would you estimate automation work and track testing progress and quality during an Agile release?
+35. A defect escapes despite passing automated tests. How would you perform root-cause analysis and improve test coverage, test data, or the testing process?
