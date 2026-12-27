@@ -1,0 +1,1366 @@
+JAVA CODING QUESTIONS, TOPIC BY TOPIC
+==================================================================================================
+
+229 questions in 46 patterns, collected from your two LinkedIn files: 114 Easy, 98 Medium and 17
+Hard. 22 are marked "Needs check".
+
+HOW TO USE THIS LIST
+
+- Work from top to bottom. Patterns go from basic to advanced inside each category, and questions
+  go from easiest to hardest inside each pattern.
+- To ask for solutions, give the pattern number, for example "solve pattern 4".
+
+HOW TO READ IT
+
+- Times is how often the question appears in both files together. Some posts are in the files more
+  than once, sometimes slightly reworded. "9 (7)" means 9 times in total, but only 7 if each
+  repeated post is counted once.
+- Needs check means the post was unclear or incomplete. The question shown is my best reading, and
+  the reason is next to it.
+- Difficulty is my own rating, because most posts do not give one.
+- Some problems appear twice on purpose: once in plain Java and once in Java Streams. The posts
+  ask for both, and the solutions are different.
+
+SUMMARY
+
+  No  Category                                    Pattern                               Questions
+--------------------------------------------------------------------------------------------------
+   1  Data Structures & Algorithms                Numbers & Maths                               3
+   2  Data Structures & Algorithms                String Basics                                 8
+   3  Data Structures & Algorithms                Array Basics                                  7
+   4  Data Structures & Algorithms                Hashing (HashMap / HashSet)                  16
+   5  Data Structures & Algorithms                Two Pointers                                  7
+   6  Data Structures & Algorithms                Sliding Window                                5
+   7  Data Structures & Algorithms                Subarray Sums (Kadane / Prefix Sum)           2
+   8  Data Structures & Algorithms                Binary Search                                 2
+   9  Data Structures & Algorithms                Linked List                                   6
+  10  Data Structures & Algorithms                Stack                                         4
+  11  Data Structures & Algorithms                Matrix                                        3
+  12  Data Structures & Algorithms                Sorting & Intervals                           3
+  13  Data Structures & Algorithms                Heap / Priority Queue                         8
+  14  Data Structures & Algorithms                Trees                                         4
+  15  Data Structures & Algorithms                Trie (Prefix Search)                          1
+  16  Data Structures & Algorithms                Backtracking                                  2
+  17  Data Structures & Algorithms                Graphs                                        4
+  18  Data Structures & Algorithms                Dynamic Programming                           2
+  19  Data Structures & Algorithms                Data Structure Design                         6
+  20  Java Streams                                Filter, Map & Limit                          14
+  21  Java Streams                                Flatten & Combine                             3
+  22  Java Streams                                Distinct & Sorting                            8
+  23  Java Streams                                Reduce & Statistics                           9
+  24  Java Streams                                Top-N & Nth Highest                           5
+  25  Java Streams                                Strings & Characters                         10
+  26  Java Streams                                Collect to Map & Partition                    5
+  27  Java Streams                                Grouping & Counting                          16
+  28  Java Streams                                Parallel Streams & Custom Collectors          3
+  29  Core Java & OOP                             Language Basics                               5
+  30  Core Java & OOP                             Writing Correct Classes                       3
+  31  Core Java & OOP                             OOP Modelling                                 3
+  32  Core Java & OOP                             Design Patterns in Code                       4
+  33  Concurrency & Multithreading                Locks & Thread Coordination                   4
+  34  Concurrency & Multithreading                Executors & CompletableFuture                 3
+  35  Concurrency & Multithreading                Thread-Safe Data Structures                   5
+  36  SQL                                         Selecting Rows                                3
+  37  SQL                                         Joins                                         5
+  38  SQL                                         Grouping & Duplicates                         7
+  39  SQL                                         Subqueries & Ranking                          6
+  40  Low-Level Design (with code)                Booking & Allocation                          2
+  41  Low-Level Design (with code)                Rate Limiting                                 2
+  42  Low-Level Design (with code)                Rules & Simulation                            1
+  43  Backend Coding (Spring Boot, REST, Kafka)   REST Endpoints                                2
+  44  Backend Coding (Spring Boot, REST, Kafka)   Reliability & Event Processing                3
+  45  Test Automation Code (Selenium / TestNG)    Selenium                                      3
+  46  Test Automation Code (Selenium / TestNG)    TestNG & Reporting                            2
+--------------------------------------------------------------------------------------------------
+      Total                                       46 patterns                                 229
+
+==================================================================================================
+DATA STRUCTURES & ALGORITHMS
+==================================================================================================
+
+1. Numbers & Maths  (3 questions)
+--------------------------------------------------------------------------------------------------
+
+1.1    Check whether a number is prime.
+       Difficulty: Easy   Times: 2 (1)
+       Hint: You only need to test divisors up to the square root of the number.
+
+1.2    Take a number, reverse its digits and add the two together. Repeat until the result is a
+       palindrome.
+       Needs check: the post only says "Reverse-add palindrome problem".
+       Difficulty: Easy   Times: 1
+       Hint: Break it into two small helpers: "reverse a number" and "is it a palindrome", then
+         loop.
+
+1.3    Find how many zeroes are at the end of n! (n factorial) without calculating the factorial.
+       Difficulty: Medium   Times: 1
+       Hint: Each trailing zero comes from one 10, so think about which factor of 10 is the rarer
+         one.
+
+
+2. String Basics  (8 questions)
+--------------------------------------------------------------------------------------------------
+
+2.1    Check whether a string contains only digits.
+       Difficulty: Easy   Times: 1
+       Hint: Look at each character and stop at the first one that is not a digit.
+
+2.2    Reverse a string without using built-in reverse methods.
+       Difficulty: Easy   Times: 5 (4)
+       Hint: Swap characters from both ends and move towards the middle.
+
+2.3    Check whether a string is a palindrome (reads the same both ways).
+       Difficulty: Easy   Times: 3
+       Hint: Compare the first and last characters and move inwards.
+
+2.4    Make the first letter of every word in a sentence a capital letter.
+       Difficulty: Easy   Times: 1
+       Hint: A letter needs changing only when the character before it is a space.
+
+2.5    Given "FIRSTNAME#MIDDLENAME#LASTNAME@AGE": count the "#" characters, replace "#" with "$",
+       make the first name uppercase, make the last name lowercase, and reverse the first name.
+       Difficulty: Easy   Times: 1
+       Hint: Find the positions of "#" and "@" first; every other step uses those positions.
+
+2.6    Reverse the order of the words in a sentence, but keep the letters inside each word as they
+       are.
+       Difficulty: Easy   Times: 5 (3)
+       Hint: Treat each word as one unit and read the units from the end.
+
+2.7    Find the longest common prefix of a list of strings.
+       Difficulty: Easy   Times: 3 (2)
+       Hint: Start with the first word as your guess and shorten it whenever another word
+         disagrees.
+
+2.8    Check whether one string is a rotation of another (example: "ajith" and "thaji").
+       Needs check: the post only says "String Rotation (ajith - thaji)"; it could also mean
+         "rotate a string by k".
+       Difficulty: Easy   Times: 2 (1)
+       Hint: Think about what you see if you write the first string twice in a row.
+
+
+3. Array Basics  (7 questions)
+--------------------------------------------------------------------------------------------------
+
+3.1    Find the highest number in a list.
+       Difficulty: Easy   Times: 2 (1)
+       Hint: Keep the best value seen so far while you loop once.
+
+3.2    Find the minimum and the maximum of an array in one loop.
+       Difficulty: Easy   Times: 1
+       Hint: Track two values at the same time instead of looping twice.
+
+3.3    Find the second largest number in an array or list.
+       Difficulty: Easy   Times: 4 (3)
+       Hint: Keep the top two values as you go, and be careful with duplicates of the largest.
+
+3.4    Find the missing number in an array of consecutive numbers (1 to n).
+       Difficulty: Easy   Times: 4 (3)
+       Hint: You know what the total should be; compare it with what you have.
+
+3.5    Best time to buy and sell a stock: find the biggest profit from one buy and one later sell.
+       Difficulty: Easy   Times: 2
+       Hint: As you walk through the days, remember the cheapest price so far.
+
+3.6    Sort an array without using the built-in sort().
+       Difficulty: Easy   Times: 1
+       Hint: Start with a simple method that keeps swapping neighbours that are in the wrong
+         order.
+
+3.7    Rotate an ArrayList of integers to the right by k positions and print it (example:
+       [1,2,3,4,5], k=2 gives [4,5,1,2,3]).
+       Difficulty: Medium   Times: 1
+       Hint: k can be larger than the list, and reversing parts of the list can do the move in
+         place.
+
+
+4. Hashing (HashMap / HashSet)  (16 questions)
+--------------------------------------------------------------------------------------------------
+
+4.1    Count how many times each number appears in an array.
+       Difficulty: Easy   Times: 1
+       Hint: Use the number as the key and its count as the value.
+
+4.2    Count how many times each character appears in a string. (One post says: without using a
+       HashMap.)
+       Difficulty: Easy   Times: 7 (5)
+       Hint: Same as counting numbers; without a map, a small array indexed by character works.
+
+4.3    Find the duplicate elements in an array or list (numbers or strings).
+       Difficulty: Easy   Times: 9 (7)
+       Hint: A HashSet tells you straight away when you have already seen a value.
+
+4.4    Remove duplicates from a list. (One post says: keep the original order.)
+       Difficulty: Easy   Times: 3 (2)
+       Hint: Pick a Set that remembers insertion order.
+
+4.5    Remove duplicate characters from a string.
+       Difficulty: Easy   Times: 3 (2)
+       Hint: Add a character to the result only the first time you meet it.
+
+4.6    Find the intersection of two arrays (the values that are in both).
+       Difficulty: Easy   Times: 1
+       Hint: Put one array in a Set and check the other against it.
+
+4.7    Check whether two strings are anagrams (same letters, different order).
+       Difficulty: Easy   Times: 4 (3)
+       Hint: Two anagrams have exactly the same character counts.
+
+4.8    Find the first repeating character in a string.
+       Difficulty: Easy   Times: 4 (3)
+       Hint: The first character that is already in your Set is the answer.
+
+4.9    Find the first non-repeating character in a string. (One post asks the same for a list of 1
+       million integers.)
+       Difficulty: Easy   Times: 10 (8)
+       Hint: Go through the data twice: once to count, once to find the first count of 1.
+
+4.10   Find the second non-repeating character in a string.
+       Difficulty: Easy   Times: 2 (1)
+       Hint: Reuse the previous solution, but do not stop at the first match.
+
+4.11   Find the last non-repeating character in a string.
+       Difficulty: Easy   Times: 1
+       Hint: Same counts as before; think about which end you start the second pass from.
+
+4.12   Given an order history, find the most recent order for each user.
+       Difficulty: Easy   Times: 1
+       Hint: Keep one "best so far" order per user ID.
+
+4.13   Loop through an array and answer a lookup question about its values.
+       Needs check: the post only says "Array traversal and lookup-based problem"; the exact
+         problem is not given.
+       Difficulty: Easy   Times: 1
+       Hint: Store what you have seen in a map or set so each lookup is fast.
+
+4.14   Two Sum: find the first two numbers in an array that add up to a target.
+       Needs check: one of the posts words it as "find the first two pair sum in a given array".
+       Difficulty: Easy   Times: 2
+       Hint: For each number, ask whether the number you still need has already been seen.
+
+4.15   Find all pairs in an array that add up to a target. (One post adds: once a number is used
+       in a pair, it cannot be used again.)
+       Difficulty: Medium   Times: 6 (5)
+       Hint: Same idea as Two Sum, but count the leftovers so that each number is used the right
+         number of times.
+
+4.16   Given a list of city names, return the city with the highest number of repeated characters.
+       Needs check: the post shows the input but not the expected output, so how to count
+         "repeated" is unclear.
+       Difficulty: Medium   Times: 1
+       Hint: Write a helper that gives one city a score, then keep the city with the best score.
+
+
+5. Two Pointers  (7 questions)
+--------------------------------------------------------------------------------------------------
+
+5.1    Move all zeroes to the end of an array and keep the order of the other numbers.
+       Difficulty: Easy   Times: 6 (4)
+       Hint: One pointer reads, the other marks where the next non-zero number goes.
+
+5.2    Move all even numbers to the left side of an array and all odd numbers to the right.
+       Difficulty: Easy   Times: 1
+       Hint: Start from both ends and swap when both sides are wrong.
+
+5.3    Merge two sorted arrays into one sorted array.
+       Difficulty: Easy   Times: 2 (1)
+       Hint: Compare the front items of both arrays and take the smaller one.
+
+5.4    Merge two sorted arrays in O(m+n) without using extra space.
+       Difficulty: Medium   Times: 2
+       Hint: Fill from the back, where the free space is.
+
+5.5    Rearrange an array so positive and negative numbers alternate and each group keeps its
+       order (input [2,5,7,-1,3,-6,-8,4,7]).
+       Needs check: the expected output in the post has one number fewer than the input (the 3 is
+         missing), so it is probably a typo.
+       Difficulty: Medium   Times: 1
+       Hint: Keep one pointer for the next positive and one for the next negative.
+
+5.6    3Sum: find all unique triplets in an array that add up to a target.
+       Difficulty: Medium   Times: 5 (4)
+       Hint: Sort first, fix one number, and the rest becomes a two-pointer pair search.
+
+5.7    Trapping Rain Water: given bar heights, find how much water stays between the bars.
+       Difficulty: Hard   Times: 1
+       Hint: The water above a bar depends on the tallest bar on each side of it.
+
+
+6. Sliding Window  (5 questions)
+--------------------------------------------------------------------------------------------------
+
+6.1    Numbers arrive one by one. Find the window of k numbers with the largest sum.
+       Needs check: the post does not say whether the window size is fixed; a fixed size k is
+         assumed.
+       Difficulty: Easy   Times: 1
+       Hint: When the window moves, add the new number and remove the old one instead of adding
+         everything again.
+
+6.2    Find the longest substring without repeating characters.
+       Difficulty: Medium   Times: 11 (10)
+       Hint: Grow the window to the right and shrink it from the left when a character repeats.
+
+6.3    Find the longest substring that has at most K different characters. (Follow-ups: make it
+       O(n); what changes if K = 2?)
+       Difficulty: Medium   Times: 2 (1)
+       Hint: Keep a count of each character in the window and shrink when there are too many
+         different ones.
+
+6.4    Keep a live count of orders in the last minute (a rolling window over time).
+       Needs check: the post says "dynamic window aggregation (rolling order count per minute)"
+         without exact input or output.
+       Difficulty: Medium   Times: 1
+       Hint: Old events must leave the window as time moves, so keep them in time order.
+
+6.5    Given a stream of request response times, find the longest period where every request
+       stayed under X ms. Events can arrive out of order.
+       Difficulty: Hard   Times: 1
+       Hint: Solve it for ordered events first, then think about how long to hold events back to
+         put them in order.
+
+
+7. Subarray Sums (Kadane / Prefix Sum)  (2 questions)
+--------------------------------------------------------------------------------------------------
+
+7.1    Find the largest sum of any continuous subarray.
+       Difficulty: Medium   Times: 1
+       Hint: At each number, decide whether to continue the current run or start a new one.
+
+7.2    Find the longest subarray whose sum is exactly K.
+       Difficulty: Medium   Times: 1
+       Hint: Remember each running total and the first place where you saw it.
+
+
+8. Binary Search  (2 questions)
+--------------------------------------------------------------------------------------------------
+
+8.1    Find the first and last position of a target in a sorted array in O(log n). Return [-1,-1]
+       if it is not there.
+       Difficulty: Medium   Times: 1
+       Hint: Finding the target once is not enough; keep searching on one side.
+
+8.2    Search for a target in a rotated sorted array in O(log n). (One post only says "Rotated &
+       sorted array".)
+       Difficulty: Medium   Times: 4
+       Hint: At least one half around the middle is always sorted.
+
+
+9. Linked List  (6 questions)
+--------------------------------------------------------------------------------------------------
+
+9.1    Reverse a linked list.
+       Difficulty: Easy   Times: 1
+       Hint: Before you change a link, save the node that comes next.
+
+9.2    Merge two sorted linked lists.
+       Difficulty: Easy   Times: 1
+       Hint: A dummy first node makes the edge cases disappear.
+
+9.3    Detect whether a linked list has a cycle.
+       Difficulty: Easy   Times: 1
+       Hint: Move two pointers at different speeds and see if they meet.
+
+9.4    Detect a cycle in a linked list and return the node where the cycle starts.
+       Difficulty: Medium   Times: 1
+       Hint: After the two pointers meet, the distance from the head has a useful pattern.
+
+9.5    Separate the odd and even integers of a linked list.
+       Needs check: the post says "separate/find odd and even integers"; it could mean by value or
+         by position.
+       Difficulty: Medium   Times: 1
+       Hint: Build two separate chains and join them at the end.
+
+9.6    Reverse a linked list in pairs (1->2->3->4->5 becomes 2->1->4->3->5).
+       Difficulty: Medium   Times: 2 (1)
+       Hint: Work on two nodes at a time and keep a link to the part before them.
+
+
+10. Stack  (4 questions)
+--------------------------------------------------------------------------------------------------
+
+10.1   Check whether the brackets in a string are balanced.
+       Difficulty: Easy   Times: 2 (1)
+       Hint: The last bracket opened must be the first one closed.
+
+10.2   Design a stack where push, pop and getMin all take O(1) time.
+       Difficulty: Medium   Times: 1
+       Hint: Each entry can remember what the minimum was when it was added.
+
+10.3   Build an iterator that flattens a nested list of integers.
+       Difficulty: Medium   Times: 1
+       Hint: Open up an inner list only when you reach it.
+
+10.4   Check whether a string of {, } and * can be made balanced, where * is a wildcard.
+       Difficulty: Medium   Times: 2 (1)
+       Hint: Instead of one count of open brackets, track the lowest and highest possible count.
+
+
+11. Matrix  (3 questions)
+--------------------------------------------------------------------------------------------------
+
+11.1   Given a matrix, a position and a value k, return the sum of that cell and all its
+       neighbours within distance k, including diagonals.
+       Difficulty: Medium   Times: 1
+       Hint: The cells form a square; take care that it does not go past the edges.
+
+11.2   Rotate an N x N matrix by 90 degrees in place.
+       Difficulty: Medium   Times: 1
+       Hint: Two simple flips give the same result as one rotation.
+
+11.3   Print a matrix in spiral order.
+       Difficulty: Medium   Times: 1
+       Hint: Keep four borders and move one of them inwards after each side.
+
+
+12. Sorting & Intervals  (3 questions)
+--------------------------------------------------------------------------------------------------
+
+12.1   Merge overlapping intervals (for example, meeting times).
+       Difficulty: Medium   Times: 3
+       Hint: Sort by start time, then compare each interval only with the last merged one.
+
+12.2   Given overlapping promotion time windows, find the total time covered by discounts.
+       Difficulty: Medium   Times: 1
+       Hint: Overlapping time must be counted once, so merge first.
+
+12.3   Given login and logout times of players, find the highest number of players active at the
+       same time.
+       Difficulty: Medium   Times: 1
+       Hint: Treat each login as +1 and each logout as -1 and go through them in time order.
+
+
+13. Heap / Priority Queue  (8 questions)
+--------------------------------------------------------------------------------------------------
+
+13.1   Find the kth largest element in an unsorted array.
+       Difficulty: Medium   Times: 2
+       Hint: You only need to keep k elements, not sort everything.
+
+13.2   Find the kth largest element in a stream of numbers.
+       Difficulty: Medium   Times: 1
+       Hint: Keep the same small heap alive between calls.
+
+13.3   Return the k most frequent words, sorted by frequency and then alphabetically.
+       Difficulty: Medium   Times: 2 (1)
+       Hint: Count first; the hard part is the comparison rule for ties.
+
+13.4   Keep the top K most frequent items while events keep arriving.
+       Difficulty: Medium   Times: 3
+       Hint: Counts change all the time, so think about how to update an item's place cheaply.
+
+13.5   Design a live leaderboard that always gives the top K players.
+       Difficulty: Medium   Times: 1
+       Hint: You need fast score updates and sorted order at the same time, so combine two
+         structures.
+
+13.6   Task Scheduler: order tasks by priority (or with a waiting time between equal tasks) so the
+       work finishes as early as possible.
+       Needs check: the post says "Task Scheduler / Priority-Based Scheduling", which can mean
+         either version.
+       Difficulty: Medium   Times: 1
+       Hint: Always pick the most urgent or most frequent task that is allowed to run.
+
+13.7   Merge K sorted lists into one sorted list. (One post describes it as merging many live
+       player-stat streams in global order.)
+       Difficulty: Hard   Times: 2
+       Hint: At any moment, only the front item of each list can be next.
+
+13.8   Find the median of a stream of numbers at any time.
+       Difficulty: Hard   Times: 1
+       Hint: Split the numbers into a smaller half and a larger half.
+
+
+14. Trees  (4 questions)
+--------------------------------------------------------------------------------------------------
+
+14.1   Print a binary tree level by level (level-order traversal).
+       Difficulty: Medium   Times: 1
+       Hint: A queue gives you the nodes in the right order.
+
+14.2   Find the lowest common ancestor of two nodes in a binary tree.
+       Difficulty: Medium   Times: 1
+       Hint: Ask each subtree whether it contains one of the nodes.
+
+14.3   Check whether a binary tree has a duplicate subtree.
+       Difficulty: Medium   Times: 1
+       Hint: Turn each subtree into a text key so you can compare them.
+
+14.4   Turn a binary tree into a string and rebuild the same tree from it (serialize and
+       deserialize).
+       Difficulty: Hard   Times: 1
+       Hint: The string must also record where children are missing.
+
+
+15. Trie (Prefix Search)  (1 question)
+--------------------------------------------------------------------------------------------------
+
+15.1   Build an autocomplete search that suggests words for a typed prefix.
+       Difficulty: Medium   Times: 2
+       Hint: Words with the same prefix can share the same path in a tree of letters.
+
+
+16. Backtracking  (2 questions)
+--------------------------------------------------------------------------------------------------
+
+16.1   Print all permutations of a string. (One post only says "Permutation-based coding
+       problem".)
+       Difficulty: Medium   Times: 2
+       Hint: Choose a character, solve the rest, then undo the choice.
+
+16.2   Combination Sum II: find all unique combinations that add up to a target, using each number
+       once.
+       Difficulty: Medium   Times: 1
+       Hint: Sort first so you can skip equal numbers at the same step.
+
+
+17. Graphs  (4 questions)
+--------------------------------------------------------------------------------------------------
+
+17.1   Detect a cycle in a directed graph. (One post asks it for service dependencies and also
+       wants invalid references found.)
+       Difficulty: Medium   Times: 2
+       Hint: A node you reach again while it is still "in progress" means a cycle.
+
+17.2   Find duplicate or fake user accounts by linking accounts that share details.
+       Needs check: the post only says "Detect fraud or duplicate user accounts across contests".
+       Difficulty: Medium   Times: 1
+       Hint: Accounts that share one detail belong to the same group, and groups can join up.
+
+17.3   Dijkstra's algorithm: find the shortest path from one node to the others in a weighted
+       graph.
+       Difficulty: Medium   Times: 1
+       Hint: Always continue from the closest node you have not finished yet.
+
+17.4   Word Ladder: change one word into another, one letter at a time, using the fewest steps.
+       Difficulty: Hard   Times: 1
+       Hint: Each word is a node, and "one letter different" is a link.
+
+
+18. Dynamic Programming  (2 questions)
+--------------------------------------------------------------------------------------------------
+
+18.1   Coin Change: find the fewest coins needed to make an amount.
+       Difficulty: Medium   Times: 1
+       Hint: The answer for an amount depends on answers for smaller amounts.
+
+18.2   Find the length of the longest increasing subsequence.
+       Difficulty: Medium   Times: 1
+       Hint: For each number, look at which earlier sequences it can extend.
+
+
+19. Data Structure Design  (6 questions)
+--------------------------------------------------------------------------------------------------
+
+19.1   Design a structure with insert, delete, search and getRandom, all in O(1).
+       Difficulty: Medium   Times: 1
+       Hint: A map is fast to search and an array is fast to pick from at random, so combine them.
+
+19.2   Design a time-based key-value store: save values with a timestamp and read the value as it
+       was at a given time.
+       Difficulty: Medium   Times: 1
+       Hint: The timestamps for each key are already in sorted order.
+
+19.3   Design a transit system with entry(rider, station), exit(rider, station) and
+       getAverageTransitTime(from, to).
+       Difficulty: Medium   Times: 1
+       Hint: Keep open trips separate from finished totals.
+
+19.4   Design a phonebook that changes over time and supports lookup by name, by number and by
+       prefix.
+       Difficulty: Medium   Times: 1
+       Hint: One structure cannot do every lookup fast, so keep several in step.
+
+19.5   Implement an LRU cache with O(1) get and put.
+       Difficulty: Medium   Times: 8 (7)
+       Hint: You need fast lookup and a "recently used" order at the same time.
+
+19.6   Implement an LFU cache (remove the least frequently used item) with O(1) operations.
+       Needs check: one post says "least-used items", which could also mean LRU.
+       Difficulty: Hard   Times: 2
+       Hint: Group the keys by how often they were used and track the lowest group.
+
+
+==================================================================================================
+JAVA STREAMS
+==================================================================================================
+
+20. Filter, Map & Limit  (14 questions)
+--------------------------------------------------------------------------------------------------
+
+20.1   Filter the even numbers from a list.
+       Difficulty: Easy   Times: 1
+       Hint: One filter with a remainder check.
+
+20.2   Find the first 3 odd numbers in a list.
+       Difficulty: Easy   Times: 2 (1)
+       Hint: Filter first, then stop early.
+
+20.3   Take the odd numbers from a list and square them.
+       Difficulty: Easy   Times: 1
+       Hint: First choose the items, then change them.
+
+20.4   Keep only the even numbers, multiply each by a constant (for example 5), then print them.
+       (One post asks for the sum instead.)
+       Difficulty: Easy   Times: 2
+       Hint: Same as before; only the last step changes.
+
+20.5   Get the 2nd and 3rd elements of a list.
+       Difficulty: Easy   Times: 1
+       Hint: Jump over some items, then take a few.
+
+20.6   Find the numbers that start with 1.
+       Difficulty: Easy   Times: 1
+       Hint: It is easier to check the first digit as text.
+
+20.7   From a list of car names, capitalise every name longer than 3 letters.
+       Difficulty: Easy   Times: 1
+       Hint: One condition and one change per name.
+
+20.8   Filter the palindrome words from a list.
+       Difficulty: Easy   Times: 1
+       Hint: Write the palindrome check as a small method and pass it to the filter.
+
+20.9   Join all employee names into one comma-separated string.
+       Difficulty: Easy   Times: 1
+       Hint: There is a ready-made collector for joining text.
+
+20.10  Find the first employee whose salary is above 50,000.
+       Difficulty: Easy   Times: 1
+       Hint: The result may not exist, so expect an Optional.
+
+20.11  Find the employees whose salary is above a given value.
+       Difficulty: Easy   Times: 3 (2)
+       Hint: Filter on a field instead of on the item itself.
+
+20.12  Find the employees who joined after a given year.
+       Difficulty: Easy   Times: 2 (1)
+       Hint: Take the year out of the joining date and compare it.
+
+20.13  Find the common elements of two lists.
+       Difficulty: Easy   Times: 2
+       Hint: Stream one list and ask whether the other one contains each item.
+
+20.14  Find the missing number(s) in a list of consecutive numbers.
+       Difficulty: Easy   Times: 1
+       Hint: Generate the full range and keep what the list does not have.
+
+
+21. Flatten & Combine  (3 questions)
+--------------------------------------------------------------------------------------------------
+
+21.1   Flatten a list of lists into one list with flatMap(). (One post also asks you to remove
+       duplicates.)
+       Difficulty: Easy   Times: 4 (3)
+       Hint: Each inner list becomes its own small stream.
+
+21.2   Combine two lists into one and keep only the unique values. (One post asks only for the
+       combined list.)
+       Difficulty: Easy   Times: 3
+       Hint: Join the two streams first, then remove repeats.
+
+21.3   Flatten nested employee and project lists into one list of projects.
+       Difficulty: Medium   Times: 1
+       Hint: Go from each employee to their list, then open that list up.
+
+
+22. Distinct & Sorting  (8 questions)
+--------------------------------------------------------------------------------------------------
+
+22.1   Remove duplicates from a list using streams.
+       Difficulty: Easy   Times: 7 (5)
+       Hint: One built-in step does it.
+
+22.2   Sort numbers in ascending and descending order.
+       Difficulty: Easy   Times: 2
+       Hint: Natural order is the default; reverse order needs a comparator.
+
+22.3   Remove duplicates from a list and sort it in descending order.
+       Difficulty: Easy   Times: 1
+       Hint: Join the two steps above and think about which should come first.
+
+22.4   Merge two integer arrays into one sorted array.
+       Difficulty: Easy   Times: 1
+       Hint: Turn both arrays into one stream before sorting.
+
+22.5   Sort employees by one field, such as salary (or name), using Comparator and streams.
+       Difficulty: Easy   Times: 7 (4)
+       Hint: Tell the comparator which field to look at.
+
+22.6   Sort employees by more than one field, for example salary and then name.
+       Difficulty: Easy   Times: 4
+       Hint: The second comparison is used only when the first is a tie.
+
+22.7   Filter employees by experience and salary, then print them in ascending or descending
+       order.
+       Difficulty: Easy   Times: 1
+       Hint: Join two conditions, then sort.
+
+22.8   Remove duplicates from a list of custom objects based on one field.
+       Difficulty: Medium   Times: 1
+       Hint: distinct() compares whole objects, so you need another way to remember the keys you
+         have seen.
+
+
+23. Reduce & Statistics  (9 questions)
+--------------------------------------------------------------------------------------------------
+
+23.1   Find the sum of a list with reduce().
+       Difficulty: Easy   Times: 1
+       Hint: Start from zero and combine two values at a time.
+
+23.2   Find the maximum and minimum number in a list.
+       Difficulty: Easy   Times: 4 (3)
+       Hint: An empty list has no maximum, so the result is an Optional.
+
+23.3   Count how many numbers are even and how many are odd.
+       Difficulty: Easy   Times: 1
+       Hint: Split into two groups and count each one.
+
+23.4   Find the longest string in a list (or the longest word in a sentence).
+       Difficulty: Easy   Times: 2
+       Hint: It is a "max" problem where you compare by length.
+
+23.5   Find the total salary of all employees as efficiently as possible.
+       Difficulty: Easy   Times: 1
+       Hint: Use a stream made for primitive numbers to avoid boxing.
+
+23.6   Find the average salary of all employees.
+       Difficulty: Easy   Times: 2 (1)
+       Hint: Turn each employee into a number first.
+
+23.7   Find the sum, average, minimum and maximum (and count) of a list of numbers or salaries in
+       one go.
+       Difficulty: Easy   Times: 3
+       Hint: One statistics object can hold all five results.
+
+23.8   Find the employee with the highest salary.
+       Difficulty: Easy   Times: 3 (2)
+       Hint: Compare employees by salary and keep the whole object.
+
+23.9   Find the youngest and the oldest employee.
+       Difficulty: Easy   Times: 1
+       Hint: Same idea, using age or date of birth.
+
+
+24. Top-N & Nth Highest  (5 questions)
+--------------------------------------------------------------------------------------------------
+
+24.1   Find the second highest number in a list.
+       Difficulty: Easy   Times: 7 (5)
+       Hint: Remove duplicates before you sort and skip.
+
+24.2   Find the second-highest salary (or the employee who earns it).
+       Difficulty: Easy   Times: 5 (4)
+       Hint: Same steps as above, but on a field.
+
+24.3   Find the second-highest salary in the IT department.
+       Difficulty: Easy   Times: 1
+       Hint: Narrow down to one department first.
+
+24.4   Find the top N highest-paid employees or salaries.
+       Difficulty: Easy   Times: 3 (2)
+       Hint: Sort from high to low, then cut the stream.
+
+24.5   Find the 3rd-highest (or Nth-highest) salary.
+       Difficulty: Medium   Times: 3 (2)
+       Hint: Turn the fixed "skip 1" into something based on N.
+
+
+25. Strings & Characters  (10 questions)
+--------------------------------------------------------------------------------------------------
+
+25.1   Reverse a string using streams.
+       Difficulty: Easy   Times: 1
+       Hint: Turn the string into characters and rebuild it back to front.
+
+25.2   Sort the characters of a string.
+       Difficulty: Easy   Times: 1
+       Hint: Characters sort like numbers.
+
+25.3   Remove duplicate characters from a string using streams.
+       Difficulty: Easy   Times: 1
+       Hint: The same step that removes duplicates from a list works on characters.
+
+25.4   Reverse each word in a sentence but keep the word order.
+       Difficulty: Easy   Times: 1
+       Hint: Split, change each word, join again.
+
+25.5   Count the vowels and consonants in a string.
+       Difficulty: Easy   Times: 1
+       Hint: Ignore anything that is not a letter, then split into two groups.
+
+25.6   Check whether two strings are anagrams using streams.
+       Difficulty: Easy   Times: 1
+       Hint: Bring both strings to the same standard form and compare.
+
+25.7   Count how many times each character appears in a string using streams.
+       Difficulty: Easy   Times: 7 (6)
+       Hint: Group equal characters together and count each group.
+
+25.8   Find the first repeated character in a string using streams.
+       Difficulty: Medium   Times: 2
+       Hint: The order of the characters matters, so choose a map that keeps it.
+
+25.9   Find the first non-repeated character in a string using streams.
+       Difficulty: Medium   Times: 7 (6)
+       Hint: Count in the original order, then take the first count of 1.
+
+25.10  Find the second non-repeated character in a string using streams.
+       Difficulty: Medium   Times: 2 (1)
+       Hint: Same as above with one more step before you take the first.
+
+
+26. Collect to Map & Partition  (5 questions)
+--------------------------------------------------------------------------------------------------
+
+26.1   Split a list of numbers into even and odd.
+       Difficulty: Easy   Times: 2
+       Hint: There is a collector made for yes/no groups.
+
+26.2   Split employees into those who earn more than 50,000 and the rest.
+       Difficulty: Easy   Times: 1
+       Hint: Same collector with a condition on a field.
+
+26.3   Convert a list into a map (for example, employee ID -> employee).
+       Difficulty: Easy   Times: 6 (5)
+       Hint: You need one function for the key and one for the value.
+
+26.4   Convert a list into a map when some keys are repeated.
+       Difficulty: Medium   Times: 1
+       Hint: Tell the collector what to do when two items want the same key.
+
+26.5   Sort a map by its values (or by its keys).
+       Difficulty: Medium   Times: 6 (5)
+       Hint: Stream the entries, and collect into a map that keeps order.
+
+
+27. Grouping & Counting  (16 questions)
+--------------------------------------------------------------------------------------------------
+
+27.1   Group employees by department.
+       Difficulty: Easy   Times: 11 (8)
+       Hint: You only need to say what the group key is.
+
+27.2   Count the employees in each department.
+       Difficulty: Easy   Times: 3 (2)
+       Hint: Group as before, but keep a number instead of a list.
+
+27.3   Count how many times each word appears in a list or a sentence.
+       Difficulty: Easy   Times: 2
+       Hint: The word itself is the group key.
+
+27.4   Group names by their first letter and count them.
+       Difficulty: Easy   Times: 1
+       Hint: The key can be worked out from the item.
+
+27.5   Find the duplicate elements in a list using streams. (Follow-ups in the posts: keep the
+       original order; also get the first duplicate.)
+       Difficulty: Medium   Times: 11 (9)
+       Hint: Count each item and keep those with more than one.
+
+27.6   Find the average salary in each department.
+       Difficulty: Medium   Times: 3
+       Hint: A second collector can work inside each group.
+
+27.7   Find the total amount per group (transactions per category, or revenue per customer).
+       Difficulty: Medium   Times: 2
+       Hint: Same shape as the average, with a sum inside each group.
+
+27.8   Find the highest-paid employee in each department.
+       Difficulty: Medium   Times: 5
+       Hint: Look for the maximum inside each group.
+
+27.9   Find both the highest-paid and the lowest-paid employee in each department.
+       Difficulty: Medium   Times: 1
+       Hint: You need two results from each group.
+
+27.10  Find the employees who have the same salary.
+       Difficulty: Medium   Times: 1
+       Hint: Group by salary and ignore groups of one.
+
+27.11  Group employees by two keys, for example department and then designation or gender. (One
+       post also wants a count.)
+       Difficulty: Medium   Times: 3
+       Hint: A group can contain another grouping.
+
+27.12  Find the 3 elements that appear most often in a list.
+       Difficulty: Medium   Times: 1
+       Hint: Count first, then sort the counts.
+
+27.13  Find the department with the most employees.
+       Difficulty: Medium   Times: 2
+       Hint: Count per department, then find the largest entry.
+
+27.14  Find the department with the highest average salary.
+       Difficulty: Medium   Times: 1
+       Hint: Average per department, then find the largest entry.
+
+27.15  Find the second-highest-paid employee in each department.
+       Difficulty: Hard   Times: 2
+       Hint: Each group needs its own sort-and-skip after grouping.
+
+27.16  Find the employees who earn more than the average of their own department.
+       Difficulty: Hard   Times: 1
+       Hint: You need the averages ready before you can filter.
+
+
+28. Parallel Streams & Custom Collectors  (3 questions)
+--------------------------------------------------------------------------------------------------
+
+28.1   Print all employee names using a parallel stream.
+       Difficulty: Easy   Times: 1
+       Hint: Notice what happens to the order.
+
+28.2   Find the bug in code that uses parallel streams.
+       Needs check: the post does not include the code.
+       Difficulty: Medium   Times: 1
+       Hint: Look for data that several threads change at the same time.
+
+28.3   Write your own custom Collector.
+       Difficulty: Hard   Times: 1
+       Hint: A collector has separate parts: create, add, combine and finish.
+
+
+==================================================================================================
+CORE JAVA & OOP
+==================================================================================================
+
+29. Language Basics  (5 questions)
+--------------------------------------------------------------------------------------------------
+
+29.1   Loop through a HashMap and read its keys and values.
+       Difficulty: Easy   Times: 1
+       Hint: Going through entries avoids a second lookup.
+
+29.2   Convert a String to a LocalDate.
+       Difficulty: Easy   Times: 1
+       Hint: The text format must match a date pattern.
+
+29.3   Use Optional to avoid a NullPointerException.
+       Difficulty: Easy   Times: 1
+       Hint: Say what should happen when the value is missing.
+
+29.4   Create and throw a custom exception.
+       Difficulty: Easy   Times: 1
+       Hint: First decide whether callers must be forced to handle it.
+
+29.5   Write code to serialize an object to a file and read it back.
+       Difficulty: Medium   Times: 1
+       Hint: The class must allow it, and some fields may need to be left out.
+
+
+30. Writing Correct Classes  (3 questions)
+--------------------------------------------------------------------------------------------------
+
+30.1   Write equals() and hashCode() correctly for a class.
+       Difficulty: Easy   Times: 2
+       Hint: Both methods must use the same fields.
+
+30.2   Sort custom objects using Comparable and Comparator, with example code.
+       Difficulty: Easy   Times: 4 (3)
+       Hint: One lives inside the class, the other outside it.
+
+30.3   Write an immutable class.
+       Difficulty: Medium   Times: 10 (9)
+       Hint: Think about fields that can still be changed from outside, such as lists and dates.
+
+
+31. OOP Modelling  (3 questions)
+--------------------------------------------------------------------------------------------------
+
+31.1   Calculate the area of different shapes using OOP.
+       Difficulty: Easy   Times: 1
+       Hint: Every shape has an area, but each one calculates it differently.
+
+31.2   B and C are children of A, and D is a child of C. Write this hierarchy with Java 17 sealed
+       classes.
+       Difficulty: Easy   Times: 1
+       Hint: Each child must also say whether it is open or closed for more children.
+
+31.3   Model a savings bank account using OOP concepts.
+       Difficulty: Medium   Times: 1
+       Hint: Decide which data must be protected and which rules belong to the account.
+
+
+32. Design Patterns in Code  (4 questions)
+--------------------------------------------------------------------------------------------------
+
+32.1   Write a Singleton class and make it thread-safe. (One post asks for all versions.)
+       Difficulty: Medium   Times: 10 (8)
+       Hint: Ask what happens if two threads ask for the object at the same moment.
+
+32.2   Implement the Factory pattern without a long if-else chain.
+       Difficulty: Medium   Times: 2
+       Hint: Let each type register itself under a key.
+
+32.3   Implement the Strategy pattern.
+       Needs check: the post only gives the pattern name.
+       Difficulty: Medium   Times: 1
+       Hint: Put each version of the behaviour behind the same interface.
+
+32.4   Implement the Builder pattern.
+       Needs check: the post only gives the pattern name.
+       Difficulty: Medium   Times: 1
+       Hint: Collect the values step by step and create the object only at the end.
+
+
+==================================================================================================
+CONCURRENCY & MULTITHREADING
+==================================================================================================
+
+33. Locks & Thread Coordination  (4 questions)
+--------------------------------------------------------------------------------------------------
+
+33.1   Write a program to show whether two threads can run two synchronized methods at the same
+       time, and explain why.
+       Needs check: the post describes the topic but not the exact code.
+       Difficulty: Medium   Times: 1
+       Hint: Ask which object each method locks.
+
+33.2   Write a program that creates a deadlock.
+       Difficulty: Medium   Times: 2 (1)
+       Hint: Two threads, two locks, opposite order.
+
+33.3   Print odd and even numbers in order using two threads.
+       Difficulty: Medium   Times: 2
+       Hint: Each thread must wait for its turn and then wake the other.
+
+33.4   Solve the Producer-Consumer problem.
+       Difficulty: Medium   Times: 5 (4)
+       Hint: Producers wait when the buffer is full, and consumers wait when it is empty.
+
+
+34. Executors & CompletableFuture  (3 questions)
+--------------------------------------------------------------------------------------------------
+
+34.1   Process 100 records with a pool of 8 threads and return the response only after all records
+       are done.
+       Difficulty: Medium   Times: 1
+       Hint: Submit everything first, then wait once for the whole group.
+
+34.2   Use CompletableFuture to call several services in parallel and combine the results.
+       Needs check: two of the three mentions only say "CompletableFuture real-time scenario".
+       Difficulty: Medium   Times: 3 (2)
+       Hint: Start all the calls before you wait for any of them.
+
+34.3   Add a time limit to CompletableFuture calls (example: 5 downstream calls must finish within
+       2 seconds).
+       Difficulty: Medium   Times: 2
+       Hint: Decide what to return for a call that is late.
+
+
+35. Thread-Safe Data Structures  (5 questions)
+--------------------------------------------------------------------------------------------------
+
+35.1   Show a case where HashMap fails with several threads and ConcurrentHashMap works.
+       Needs check: the post only says "ConcurrentHashMap vs HashMap scenario".
+       Difficulty: Easy   Times: 2 (1)
+       Hint: Let many threads update the same keys and compare the final counts.
+
+35.2   Implement a blocking queue.
+       Needs check: the post only says "BlockingQueue implementation".
+       Difficulty: Medium   Times: 1
+       Hint: It is Producer-Consumer hidden inside one class.
+
+35.3   Implement a thread-safe in-memory cache without third-party libraries.
+       Difficulty: Medium   Times: 4
+       Hint: Checking for a key and adding it must be one single step.
+
+35.4   Build a fast in-memory queue with many producers, many consumers and task priorities.
+       Difficulty: Hard   Times: 1
+       Hint: Start from a blocking queue and change how the next item is chosen.
+
+35.5   Implement a thread-safe LRU cache. (One post asks for a lock-free version.)
+       Difficulty: Hard   Times: 3
+       Hint: Even a read changes the "recently used" order, so reads also need care.
+
+
+==================================================================================================
+SQL
+==================================================================================================
+
+36. Selecting Rows  (3 questions)
+--------------------------------------------------------------------------------------------------
+
+36.1   Read one page of rows, for example first and last name for 20 users starting from the 5th
+       row.
+       Difficulty: Easy   Times: 5 (2)
+       Hint: Decide how many rows to skip and how many to take, and always sort first.
+
+36.2   Turn codes into names (A -> Apple, B -> Banana) and handle NULL values in a query.
+       Difficulty: Easy   Times: 2
+       Hint: SQL has its own if/else, and a function that picks the first non-null value.
+
+36.3   List all tables in a database and their columns.
+       Difficulty: Easy   Times: 1
+       Hint: The database keeps information about itself in system tables.
+
+
+37. Joins  (5 questions)
+--------------------------------------------------------------------------------------------------
+
+37.1   Write an INNER JOIN between two tables of your choice. (One post only says "basic
+       join-based queries".)
+       Difficulty: Easy   Times: 4 (2)
+       Hint: Find the column that links the two tables.
+
+37.2   Show all employees with their department. Follow-up: also include employees who have no
+       department.
+       Difficulty: Easy   Times: 1
+       Hint: The join type decides whether unmatched rows stay.
+
+37.3   Get employee details for a given project name, using Employee and Project tables.
+       Difficulty: Easy   Times: 1
+       Hint: Join first, then filter by the project name.
+
+37.4   Find records in one table that have no matching record in another table.
+       Difficulty: Easy   Times: 1
+       Hint: Keep every row from the left side and look for the empty matches.
+
+37.5   Find employees who earn more than their manager, from one Employee table with a manager_id.
+       Difficulty: Medium   Times: 1
+       Hint: Use the same table twice with two different names.
+
+
+38. Grouping & Duplicates  (7 questions)
+--------------------------------------------------------------------------------------------------
+
+38.1   Group employees by department and count them.
+       Difficulty: Easy   Times: 4 (2)
+       Hint: One result row per department.
+
+38.2   Find the highest salary in each department.
+       Difficulty: Easy   Times: 2 (1)
+       Hint: Same grouping with a different function.
+
+38.3   From 100K insurance policies, find the total premium for each state.
+       Difficulty: Easy   Times: 1
+       Hint: Same grouping, adding up an amount.
+
+38.4   Write a query that uses GROUP BY with HAVING.
+       Needs check: the post does not give a specific table or condition.
+       Difficulty: Easy   Times: 1
+       Hint: HAVING filters groups, not single rows.
+
+38.5   Find duplicate rows in a table (one post: customers with the same email more than once).
+       Difficulty: Easy   Times: 6 (4)
+       Hint: Group by the columns that should be unique and look at the group size.
+
+38.6   Find employees who have the same salary.
+       Difficulty: Medium   Times: 2 (1)
+       Hint: Find the repeated salaries first, then go back for the employees.
+
+38.7   Remove duplicate records from a table but keep one copy.
+       Difficulty: Medium   Times: 3 (2)
+       Hint: Give the copies numbers so you know which one stays.
+
+
+39. Subqueries & Ranking  (6 questions)
+--------------------------------------------------------------------------------------------------
+
+39.1   Find the second-highest salary. (Four posts say: without LIMIT or TOP.)
+       Difficulty: Medium   Times: 14 (10)
+       Hint: It is the highest salary below the highest one.
+
+39.2   Find the Nth-highest salary.
+       Difficulty: Medium   Times: 2 (1)
+       Hint: Decide first how ties should be counted.
+
+39.3   Rank rows with RANK(), for example players on a leaderboard by score.
+       Needs check: one post only says "application of the RANK() function"; the other asks for an
+         efficient leaderboard query.
+       Difficulty: Medium   Times: 2
+       Hint: A window function adds a rank without merging rows.
+
+39.4   Find employees who earn more than the average salary of their department.
+       Difficulty: Medium   Times: 2 (1)
+       Hint: Each row must be compared with a value from its own group.
+
+39.5   Find the second-highest salary in each department.
+       Difficulty: Hard   Times: 1
+       Hint: Restart the ranking for every department.
+
+39.6   Write a query for user retention after 1, 7 and 30 days (D1/D7/D30) without counting a user
+       twice.
+       Difficulty: Hard   Times: 2 (1)
+       Hint: Fix each user's first day, then check for activity on exact later days.
+
+
+==================================================================================================
+LOW-LEVEL DESIGN (WITH CODE)
+==================================================================================================
+
+40. Booking & Allocation  (2 questions)
+--------------------------------------------------------------------------------------------------
+
+40.1   Design a parking lot: how users know a slot is empty, how the first user gets a slot, and
+       how the next free slot is found after someone leaves.
+       Difficulty: Medium   Times: 1
+       Hint: Think about which structure always gives you the best free slot quickly.
+
+40.2   Design a reservation system: search availability, hold a seat, confirm a booking and
+       prevent double booking.
+       Difficulty: Medium   Times: 1
+       Hint: A held seat is a third state between free and booked, and it must expire.
+
+
+41. Rate Limiting  (2 questions)
+--------------------------------------------------------------------------------------------------
+
+41.1   Implement a rate limiter, for example 5 requests per user per minute. (One post also wants
+       fairness between users and short bursts allowed.)
+       Difficulty: Medium   Times: 13 (10)
+       Hint: Decide what you must remember for each user to allow or reject the next request.
+
+41.2   Implement rate limiting (token bucket or leaky bucket) that works across many service
+       instances.
+       Difficulty: Hard   Times: 1
+       Hint: The count must live in one shared place and be updated in one step.
+
+
+42. Rules & Simulation  (1 question)
+--------------------------------------------------------------------------------------------------
+
+42.1   Machine coding: build a cricket scoreboard. Read ball-by-ball input (runs, wides, no-balls,
+       wickets), print player and team scores after each over, change strike and decide the
+       winner.
+       Difficulty: Hard   Times: 1
+       Hint: Let each ball update small objects such as player, over and team instead of one big
+         method.
+
+
+==================================================================================================
+BACKEND CODING (SPRING BOOT, REST, KAFKA)
+==================================================================================================
+
+43. REST Endpoints  (2 questions)
+--------------------------------------------------------------------------------------------------
+
+43.1   Write a complete Spring Boot REST controller for /employee/details/123?city=kolkata.
+       Difficulty: Easy   Times: 1
+       Hint: One value is part of the path and the other is a query parameter.
+
+43.2   Implement pagination (and sorting) in a Spring Boot API.
+       Difficulty: Easy   Times: 3 (2)
+       Hint: Spring Data can build the page for you if you pass the right object.
+
+
+44. Reliability & Event Processing  (3 questions)
+--------------------------------------------------------------------------------------------------
+
+44.1   Retry failed REST API calls, with a growing wait between tries.
+       Difficulty: Medium   Times: 3 (2)
+       Hint: Decide which errors are worth retrying and when to stop.
+
+44.2   Handle duplicate Kafka messages so that each event is processed only once.
+       Difficulty: Medium   Times: 3 (2)
+       Hint: Give every event an ID and check whether you have already handled it.
+
+44.3   Process event streams in batches and write the combined results to a database.
+       Needs check: the post gives one line without input or output.
+       Difficulty: Hard   Times: 1
+       Hint: Collect in memory, write in groups, and plan for a failure in the middle.
+
+
+==================================================================================================
+TEST AUTOMATION CODE (SELENIUM / TESTNG)
+==================================================================================================
+
+45. Selenium  (3 questions)
+--------------------------------------------------------------------------------------------------
+
+45.1   Write Selenium code to handle multiple browser windows.
+       Difficulty: Easy   Times: 1
+       Hint: Save the first window's ID before you switch.
+
+45.2   Write the syntax of a fluent wait and give one case where you would use it.
+       Difficulty: Easy   Times: 1
+       Hint: You set the time limit, how often to check, and what to ignore.
+
+45.3   Write Selenium code to handle an authentication pop-up.
+       Difficulty: Medium   Times: 1
+       Hint: This pop-up belongs to the browser, not the page.
+
+
+46. TestNG & Reporting  (2 questions)
+--------------------------------------------------------------------------------------------------
+
+46.1   Write the method of TestNG's IAnnotationTransformer interface.
+       Difficulty: Medium   Times: 1
+       Hint: It lets you change test annotations while the tests run.
+
+46.2   Write code for custom test reports (Extent Report and Allure).
+       Difficulty: Medium   Times: 1
+       Hint: Hook into the test start, pass and fail events.
+
+==================================================================================================
+BORDERLINE QUESTIONS I LEFT OUT
+==================================================================================================
+
+These are close to coding questions, but the posts ask for a discussion, a high-level design or a
+prediction, or they give no actual question. Line numbers are there so you can look them up. F1 is
+"Latest linked In interview Questions.txt" and F2 is "Linked In Interview Questions.txt".
+
+HIGH-LEVEL SYSTEM DESIGN (ARCHITECTURE, NOT CODE)
+
+- Design topic lists that include a parking lot, library management, chat app, payment system and
+  similar (F1 lines 52-179, 473-548, 3202-3218, 3570-3576, 5475-5497). The parking lot question
+  that asks for real logic is in the main list.
+- BookMyShow (F1 3566), rules management system (F1 4671), alert monitoring system (F2 777), URL
+  shortener (F1 3391, 3969, 5477), replay-safe data ingestion (F2 2544, 2815)
+- Rate limiter for a huge or global system (F1 331, 1988, 3238, 3968, 5481, 6172, 6572, 6759). The
+  version you would code is in the main list.
+- Money-transfer API (F1 3180), Aggregator pattern for events that arrive out of order (F1 6854)
+
+DESIGN PRINCIPLES AND PATTERNS (DISCUSSION ONLY)
+
+- "Which design pattern fits this situation?" scenarios (F1 559-583) and SOLID principle scenarios
+  (F1 4161-4175)
+- Bird, FlyingBird and Penguin class hierarchy (F1 2671), payment types with OOP (F1 3089)
+- Pattern names listed as topics: Factory, Singleton, Strategy, Observer, Adapter, Builder (F1
+  5298-5302, 5999-6005)
+
+"HOW DO YOU IMPLEMENT..." QUESTIONS ABOUT SPRING AND BACKEND (USUALLY ANSWERED BY TALKING)
+
+- Global exception handling (F1 448, 4068), JWT login (F1 443, 4945), custom and @Query queries
+  (F1 6608-6609), fetch a customer by ID (F2 157)
+- Idempotent APIs and duplicate requests (F1 316, 3596; F2 2634-2653), optimistic and pessimistic
+  locking (F1 3961, 3964)
+- Outbox pattern (F1 5025, 5870), Saga pattern (F1 3001), distributed locks (F1 465, 5031, 5878),
+  circuit breaker (F2 85), dead-letter queue and retries (F1 6865)
+- Create a Kafka producer and consumer (F1 859-860)
+
+PREDICT THE OUTPUT (YOU READ CODE, YOU DO NOT WRITE IT)
+
+- try/catch/finally (F1 2470), Double.MIN_VALUE > 0.0d (F2 1534, 1958, 2952), Comparable with a
+  TreeSet (F1 6500), multithreading output (F1 6517), 100 threads increasing one counter (F1 3472)
+
+CODING WAS MENTIONED, BUT NO QUESTION WAS GIVEN
+
+- "Identify mistakes in a Spring Boot code snippet" (F1 4577), "SQL coding questions" (F1 4582),
+  "Sorting techniques algorithm?" (F2 1477), "Thread-safe" (F2 863)
+
+THEORY QUESTIONS INSIDE CODING LISTS
+
+- map() vs flatMap() (F1 1484, 2411), WHERE vs HAVING and INNER vs LEFT JOIN (F1 1493-1494,
+  2420-2421), sequential vs parallel streams (F1 22), what a self join is (F1 2469; F2 1784)
+
+LARGE DATA AND PRODUCTION SCENARIOS
+
+- Process a 5 GB CSV file without running out of memory (F1 6173, 6573, 6746), add a column to a
+  300-million-row table (F1 5173), pagination for billions of rows (F1 3606)
+- Database schema for a ride-sharing app (F1 219), which collections to use for the latest 100
+  events per user (F1 6726)
+- Race conditions and safe account updates, asked as a discussion (F1 3161, 3946, 6906),
+  CompletableFuture chaining as a topic only (F1 6367; F2 2138)
+
+SMALL TOOL QUESTIONS
+
+- Convert old Java code to a lambda (F2 2086), verify in Mockito that a method was called twice
+  (F2 1574), check a status code in Postman (F1 2104), write an XPath for an element that is not
+  shown (F1 4220)
+
+LINKS ONLY
+
+- A list of concurrency links, such as Producer-Consumer, thread-safe cache and blocking queue (F2
+  1410-1429). These three are in the main list because other posts ask for them.
